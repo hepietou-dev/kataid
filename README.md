@@ -1,62 +1,124 @@
-# 印尼语背词
+# kataid
 
-一个给中文母语的印尼语初学者用的背单词 App。
+面向中文母语初学者的印尼语背单词 Android 应用。5000 个高频词、内置离线语音，全部内容随安装包分发，运行时不联网。
 
-我自己在学印尼语，发现市面上的印尼语单词软件要么是给印尼人学中文做的，要么是给英语用户做的，中文母语者想背印尼语单词几乎没有顺手的工具。所以自己做了这个：5000 个高频词，每个词都有中文释义、词性和一句印尼语例句（附中文翻译），全部打包在安装包里，不联网也能用。
+## 概述
 
-## 下载
+| 项目 | 说明 |
+| --- | --- |
+| 词库规模 | 5000 词，101 个单元 |
+| 单元划分 | 前 11 个单元为入门主题（问候、数字、饮食等），其余按词频排序，每单元 50 词 |
+| 词条内容 | 印尼语词、中文释义、词性、印尼语例句、例句中文译文 |
+| 语音 | Piper `id_ID-news_tts-medium`（int8），经 sherpa-onnx 离线推理 |
+| 安装包 | 约 44 MB，minSdk 26 / targetSdk 37 |
+| 权限 | 不申请任何权限 |
 
-去 [Releases](https://github.com/hepietou-dev/kataid/releases) 拿最新的 APK，直接装。约 44 MB，需要 Android 8.0 以上。
+例句为人工编写，非词典原文，长度控制在 4–12 词。
 
-## 它是怎么学的
+## 功能
 
-每天的任务分成若干组，默认每组 10 个词：
+**学习流程**
 
-1. 先把这一组每个词的中文意思选对（四选一）。
-2. 整组选完，再统一拼写一遍——给出中文意思和挖掉单词的例句，你把印尼语单词拼出来。
-3. 小结页过一眼这组词，然后进下一组。
+每日任务按组划分，每组词数可配置（5/10/15/20，默认 10）。每组包含两个阶段：
 
-答错的词会回到本组末尾重考，重考几次由这个词的熟练度决定，越不熟练重复越多。
+1. **选择释义**：逐词四选一。
+2. **拼写**：整组释义全部选完后进入，给出中文释义与挖空例句，需完整拼出印尼语单词。
 
-复习和新学走的是同一套流程，只是词从"该复习了"的池子里取。复习时间按艾宾浩斯遗忘曲线排（1、2、4、7、15、30 天）。熟练度完全由正确率算出来，分未学、陌生、模糊、认识、熟悉、掌握六档，在首页和统计页能看到分布。
+阶段完成后显示本组小结，随后进入下一组。复习模式流程相同，词源来自复习池。
 
-发音是离线的，内置了 Piper 的印尼语语音模型，单词和例句都能读，不用连网。
+**间隔重复**
 
-## 想改词库的话
+- 复习间隔 1 / 2 / 4 / 7 / 15 / 30 天，答对升级，答错重置并于次日重出。
+- 答错的词追加到当前阶段队列末尾重考，重考次数由熟练度决定（1–3 次）。
 
-词库在 `kataid-data/` 里。词是我用 Python 脚本从公开语料里按词频筛出来的，释义和例句是手工写的：
+**熟练度**
 
-- `scripts/select_5000.py`：从候选池里挑出 5000 个高频词
-- `build/authored/a_01.txt` 到 `a_09.txt`：手工写的释义和例句，一行一个词，格式是 `id|释义|词性|印尼语例句|中文译文`
-- `scripts/validate_authored.py`：校验每条例句里确实出现了对应的词
-- `scripts/build_words5k.py`：把上面这些合并成 App 用的 `words.json`
+依据正确率分为未学、陌生、模糊、认识、熟悉、掌握六档：
 
-改完词库跑 `python scripts/build_words5k.py`，结果会直接写进 `kataid-android/app/src/main/assets/words.json`。
+- 正确率低于 80% 的词常驻复习池；其余仅在间隔到期时出现。
+- 正确率越低，答错后在本组末尾重出的次数越多。
 
-## 想自己编译的话
+**其他**
+
+- 单词本：全部 / 错词 / 不熟三个标签，支持搜索，可单独播放单词与例句发音。
+- 统计：连续打卡、今日新学与复习数、正确率、近 7 天题量、熟练度分布。
+- 反馈：选项按压缩放与颜色过渡；点击、答对、答错、组完成均有合成音效与震动，可分别关闭。
+- 设置：每日新词上限、每组单词数、每日复习上限、自动朗读、音效、震动、清空学习进度。
+
+## 构建
+
+环境：JDK 17、Android SDK（compileSdk 37 / API 37.1）。
+
+**Debug**
 
 ```bash
 cd kataid-android
 ./gradlew :app:assembleDebug
 ```
 
-这样出来的 debug 版不需要任何额外配置，装到手机上就能用，只是包名带 `.debug` 后缀，和正式版可以并存。
+无需签名配置，产物包名带 `.debug` 后缀，可与正式版并存安装。
 
-要出正式签名版，得先在 `kataid-android/local.properties` 里补上这几行：
+**Release**
+
+在 `kataid-android/local.properties` 中配置：
 
 ```properties
-sdk.dir=你的 Android SDK 路径
-kataid.storePassword=签名密码
-kataid.keyAlias=签名别名
-kataid.keyPassword=签名密码
+sdk.dir=<Android SDK 路径>
+kataid.storePassword=<keystore 密码>
+kataid.keyAlias=<密钥别名>
+kataid.keyPassword=<密钥密码>
 ```
 
-然后 `./gradlew :app:assembleRelease`。签名用的 keystore 不在仓库里（也不该放），所以从零 clone 下来是出不了正式版的，得自己生成一个。
+```bash
+./gradlew :app:assembleRelease
+```
 
-## 词库来源
+签名密钥需自行生成并置于 `kataid-android/keystore/kataid.jks`。该文件未纳入版本控制，仓库不包含可用的签名凭据。
 
-释义参考了 CC-CPLUSDICT 和 CC-CEDICT，都是 CC BY-SA 4.0 协议，署名和协议全文在 `kataid-data/NOTICE.md` 和 `kataid-data/LICENSE`。例句是我自己写的，不是词典里现成的。
+## 目录结构
 
-## 用到的技术
+```
+kataid-android/                     Android 工程
+  app/src/main/java/com/hepietou/kataid/
+    MainActivity.kt                 入口与导航
+    Model.kt                        词库加载
+    Store.kt                        进度持久化、间隔重复与熟练度
+    Screens.kt                      首页与答题流程
+    Screens2.kt                     单词本、统计、设置
+    Speaker.kt                      离线语音合成
+    Sfx.kt                          合成音效
+  app/src/main/assets/
+    words.json                      5000 词词库
+    tts/                            Piper 模型与 espeak-ng 数据
+kataid-data/                        词库构建管线
+  scripts/                          Python 脚本
+  build/authored/                   人工编写的释义与例句
+  build/l1/                         入门单元词表
+  NOTICE.md / LICENSE               词库来源署名与协议
+```
 
-Kotlin + Jetpack Compose + Material 3，没引别的 UI 库。语音合成是 sherpa-onnx 加 Piper 的 `id_ID-news_tts-medium` 模型。音效是运行时用代码合成的，所以不占安装包体积。
+## 词库管线
+
+1. `build_candidates5k.py`：由印尼语词频表与 CC-CPLUSDICT 反向索引构建候选池。
+2. `select_5000.py`：过滤专有名词、英语词与黏着形式，选出 5000 词。
+3. `prep_batches.py`：剔除已由入门单元覆盖的词，生成待编写清单 `build/authored/list.txt`。
+4. 人工编写 `build/authored/a_*.txt`，每行 `id|释义|词性|印尼语例句|中文译文`。
+5. `validate_authored.py`：校验 id 存在于清单、释义含中文、词性合法、例句首字母大写且以句末标点结尾、例句中包含该词（拼写阶段依赖此项挖空）。
+6. `pick_spares.py`：从候选池中取出未入选的词，用于补齐被剔除的词条。
+7. `build_words5k.py`：合并入门单元、已编写词条与补位词，输出 `words.json`。
+
+说明：脚本内路径为本地绝对路径，且原始语料（`kataid-data/raw/`）未纳入版本控制。克隆后需自行下载语料并调整路径，管线才能运行。已编写完成的词条与最终词库本身可直接使用。
+
+## 技术栈
+
+- Kotlin + Jetpack Compose + Material 3，未引入其他 UI 库
+- AGP 9.4.0（内置 Kotlin 支持）、Gradle 9.7.1
+- sherpa-onnx 1.13.8（静态链接 onnxruntime）+ Piper VITS 模型
+- R8 代码压缩与资源收缩
+- 音效在运行时以代码合成，不占用安装包体积
+
+## 许可与署名
+
+词库释义参考 CC-CPLUSDICT 与 CC-CEDICT，均采用 CC BY-SA 4.0，署名与协议全文见 `kataid-data/NOTICE.md` 与 `kataid-data/LICENSE`。例句为本项目原创。
+
+本仓库的代码部分未指定许可。
