@@ -1,0 +1,500 @@
+1880|活活|adv|Dia dibakar hidup-hidup.|他被活活烧死。
+1881|扔；抛|v|Dia melemparkan batu itu.|他扔了那块石头。
+1882|阻挡；妨碍|v|Jangan menghalangi jalan.|别挡路。
+1883|税|n|Pajak itu harus dibayar.|税必须交。
+1884|照顾；护理|v|Dia merawat ibunya.|他照顾妈妈。
+1885|汤|n|Sup itu masih panas.|汤还是热的。
+1886|包裹；套餐|n|Paket itu datang sore.|包裹下午到了。
+1887|最高的|adj|Gedung itu tertinggi di kota.|那栋楼是城里最高的。
+1888|录音；录制|v|Dia merekam suara itu.|他录下了那声音。
+1889|抢劫案|n|Perampokan itu terjadi malam.|抢劫发生在夜里。
+1890|跌落；掉下|v|Dia terjatuh dari tangga.|他从梯子上摔下来。
+1891|很；非常（口语）|adv|Rumahnya bagus banget.|他家漂亮得很。
+1892|比赛；竞争|n|Kompetisi itu diikuti banyak orang.|比赛有很多人参加。
+1893|百分比；百分之|n|Sepuluh persen dari itu cukup.|其中的百分之十就够了。
+1894|钻石|n|Berlian itu sangat berkilau.|钻石很闪。
+1895|考虑；权衡|v|Dia mempertimbangkan pilihan itu.|他考虑那个选择。
+1896|射手；枪手|n|Penembak itu sangat akurat.|那位射手很准。
+1898|储备；备用|n|Cadangan itu disimpan di gudang.|储备放在仓库里。
+1899|态度；立场|n|Sikap dia sangat sopan.|他态度很有礼貌。
+1901|矿；矿井|n|Tambang itu sudah ditutup.|那座矿已经关闭。
+1902|辩护；保卫|v|Dia membela temannya.|他保护朋友。
+1903|助手；助理|n|Asisten itu membantu pekerjaan.|助理帮忙做事。
+1904|钓鱼|v|Dia memancing di sungai.|他在河里钓鱼。
+1905|邀请；约|v|Dia mengajak saya makan.|他约我吃饭。
+1906|圆圈；圈子|n|Lingkaran itu tidak sempurna.|那个圆不完美。
+1907|永恒；永久|adj|Cinta itu tidak abadi.|爱情不是永恒的。
+1908|忽视；不理|v|Dia mengabaikan nasihat itu.|他不听那个劝告。
+1909|披萨|n|Kami memesan pizza.|我们点了披萨。
+1911|后代；血统|n|Keturunan dia berasal dari Jawa.|他的祖籍在爪哇。
+1912|讲故事；聊天|v|Dia bercerita tentang masa kecil.|他讲起小时候的事。
+1913|背叛|v|Dia mengkhianati temannya.|他背叛了朋友。
+1914|习惯|n|Kebiasaan itu sulit diubah.|习惯很难改。
+1915|教|v|Dia mengajarkan cara menulis.|他教写字的方法。
+1916|对待；处理|v|Dia memperlakukan saya dengan baik.|他对我很好。
+1917|团体；组|n|Grup itu terdiri dari sepuluh orang.|那个组有十个人。
+1919|奖；表彰|n|Penghargaan itu diberikan.|奖项颁发了。
+1920|灰尘|n|Debu itu menempel di meja.|灰尘粘在桌上。
+1921|呕吐|v|Dia muntah setelah makan.|他吃完就吐了。
+1922|文件；档案|n|Berkas itu sudah diperiksa.|文件已经审核。
+1923|任何人（否定）|pron|Tidak ada siapa-siapa di sini.|这里一个人也没有。
+1924|支持|n|Dukungan itu sangat berarti.|那份支持很有意义。
+1925|解释；说明|n|Penjelasan itu cukup jelas.|解释相当清楚。
+1926|脖子；颈|n|Leher dia terasa kaku.|他脖子发僵。
+1927|流；流动|v|Air itu mengalir ke selatan.|水向南流。
+1928|民事；平民|adj|Kasus sipil itu selesai.|那起民事案件结束了。
+1929|牺牲；献出|v|Dia mengorbankan waktunya.|他牺牲了自己的时间。
+1930|船员；工作人员|n|Kru kapal itu bekerja bergantian.|船员轮流工作。
+1931|坚强；强悍|adj|Dia orang yang tangguh.|他是个坚强的人。
+1932|潜入；溜进|v|Dia menyelinap ke dalam ruangan.|他溜进了房间。
+1933|被绑；受约束|adj|Tangan dia terikat.|他的手被绑着。
+1934|叛军；造反者|n|Pemberontak itu sudah menyerah.|叛军已经投降。
+1935|癌症|n|Kanker itu bisa diobati.|癌症可以治疗。
+1936|猜测；怀疑|v|Saya menduga dia tahu.|我猜他知道。
+1937|保险|n|Asuransi itu melindungi mobil.|保险保障那辆车。
+1938|夺取；抢走|v|Mereka merebut tempat itu.|他们夺取了那个地方。
+1939|角色；作用|n|Peran dia sangat penting.|他的作用很重要。
+1940|更何况；再说|conj|Apalagi dia belum makan.|更何况他还没吃饭。
+1941|使成为可能|v|Itu memungkinkan kita pergi.|那让我们能去。
+1942|阻止；预防|v|Dia mencegah kesalahan itu.|他阻止了那个错误。
+1943|推|v|Dorong pintu itu pelan.|轻轻推那扇门。
+1944|胸；胸口|n|Dada dia terasa sesak.|他胸口发闷。
+1945|被叫；被传唤|v|Dia dipanggil ke kantor.|他被叫到办公室。
+1946|灰；灰烬|n|Abu itu dibuang di tempatnya.|灰被倒在指定处。
+1947|迹象；征兆|n|Tanda-tanda itu sudah muncul.|那些迹象已经出现。
+1948|观众|n|Penonton itu bertepuk tangan.|观众鼓掌。
+1949|网站；遗址|n|Situs itu bisa dibuka.|那个网站能打开。
+1950|被偷|v|Sepeda itu dicuri.|那辆自行车被偷了。
+1951|出生|v|Dia dilahirkan di desa.|他在村里出生。
+1952|锁；锁定|v|Dia mengunci pintu.|他锁了门。
+1953|信念；确信|n|Keyakinan dia sangat kuat.|他的信念很坚定。
+1954|小便|v|Dia kencing di toilet.|他在厕所小便。
+1955|风险|n|Risiko itu terlalu besar.|风险太大。
+1956|追；追赶|v|Kejar dia sebelum pergi.|在他走之前追上他。
+1957|折断；打断|v|Dia mematahkan ranting itu.|他折断了那根树枝。
+1958|性格；角色；字符|n|Karakter dia cukup kuat.|他性格很强。
+1959|原谅|v|Dia memaafkan kesalahan saya.|他原谅了我的错误。
+1960|墙|n|Tembok itu sangat tebal.|那面墙很厚。
+1961|戏剧；剧|n|Drama itu sangat seru.|那部剧很精彩。
+1962|加；增加|v|Tambah sedikit garam.|加点盐。
+1963|让开；躲开|v|Menyingkir dari jalan itu.|从那条路上让开。
+1964|形成；组成|v|Mereka membentuk tim baru.|他们组建了新队伍。
+1965|正好；合适|adv|Ukurannya pas sekali.|尺码正合适。
+1966|签字；签署|v|Dia menandatangani kontrak.|他签了合同。
+1967|银|n|Perak itu berkilau.|银闪闪发亮。
+1968|骗子|n|Penipu itu sudah tertangkap.|骗子已经被抓。
+1969|被吃；被消耗|v|Kue itu dimakan habis.|蛋糕被吃光了。
+1970|打开；点燃|v|Dia menyalakan lampu.|他开了灯。
+1971|场景；片段|n|Adegan itu sangat lucu.|那个场景很搞笑。
+1972|生；分娩|v|Dia melahirkan anak laki-laki.|她生了个男孩。
+1973|口袋；袋子|n|Kantong itu robek.|袋子破了。
+1974|指控；控告|n|Tuduhan itu tidak terbukti.|指控没有证据。
+1975|取消|v|Dia membatalkan janji itu.|他取消了那个约定。
+1976|箱子；柜子|n|Peti itu berisi emas.|箱子里装着金子。
+1977|堡垒|n|Benteng itu sudah tua.|那座堡垒很旧。
+1978|即使；虽然|conj|Sekalipun sulit, dia tetap mencoba.|即使难他还是试。
+1979|保护者；护身符|n|Dia menjadi pelindung kami.|他成了我们的保护者。
+1980|跳|v|Dia lompat dari pagar.|他从栅栏上跳下来。
+1981|男生；男人|n|Cowok itu teman saya.|那男生是我朋友。
+1982|信用；贷款|n|Kredit itu harus dicicil.|贷款要分期还。
+1983|装着；含有|v|Kotak itu berisi uang.|盒子里装着钱。
+1984|领域；面|n|Bidang itu sangat luas.|那个领域很广。
+1985|一片；一块|n|Saya makan sepotong roti.|我吃了一片面包。
+1986|计数；倒数|n|Hitungan itu dimulai dari sepuluh.|倒数从十开始。
+1987|起重机；拖车|n|Derek itu mengangkat mobil.|拖车把车吊起来。
+1988|结果；后果|n|Akibat itu sangat serius.|后果很严重。
+1989|警惕；小心|adj|Dia selalu waspada.|他总是很警惕。
+1990|有问题|adj|Orang itu bermasalah.|那个人有问题。
+1991|脱下；放开|v|Dia melepas sepatunya.|他脱了鞋。
+1992|设施|n|Fasilitas di sini lengkap.|这里的设施齐全。
+1993|存在；所在|n|Keberadaan dia tidak diketahui.|他的下落不明。
+1994|被建造|v|Jalan itu dibangun tahun lalu.|那条路去年修的。
+1995|油漆；颜色|n|Cat dinding itu sudah pudar.|墙漆已经褪色。
+1996|圈；轮|n|Putaran pertama itu mudah.|第一轮很容易。
+1997|假装|v|Dia pura-pura tidur.|他假装睡觉。
+1998|要求；起诉|v|Dia menuntut keadilan.|他要求公正。
+1999|检查员；督察|n|Inspektur itu memeriksa pabrik.|检查员在查工厂。
+2000|禁止|v|Dilarang masuk ke sini.|这里禁止入内。
+2001|友谊|n|Persahabatan itu sudah lama.|那段友谊很久了。
+2002|鼻子|n|Hidung dia berdarah.|他鼻子流血了。
+2003|腐烂；臭|adj|Buah itu sudah busuk.|那水果已经烂了。
+2004|洗|v|Dia mencuci piring.|他洗碗。
+2005|外表；表演|n|Penampilan dia sangat rapi.|他外表很整洁。
+2006|记者|n|Wartawan itu mewawancarai dia.|记者采访了他。
+2007|奶酪|n|Keju itu asin.|奶酪很咸。
+2008|电梯|n|Lift itu sedang rusak.|电梯坏了。
+2009|政党；一场|n|Partai itu menang dalam pemilihan.|那个政党在选举中获胜。
+2010|最重要|adj|Hal terpenting adalah kesehatan.|最重要的是健康。
+2011|诗|n|Puisi itu sangat indah.|那首诗很美。
+2012|员工|n|Karyawan itu masuk tepat waktu.|员工准时上班。
+2013|区域；地带|n|Zona itu berbahaya.|那一带很危险。
+2014|人质|n|Sandera itu sudah dibebaskan.|人质已经获释。
+2015|介绍|v|Dia memperkenalkan temannya.|他介绍了朋友。
+2016|舞者|n|Penari itu bergerak dengan indah.|舞者动作优美。
+2017|省长；总督|n|Gubernur itu meresmikan jalan.|省长为道路揭幕。
+2018|慢；轻声|adv|Bicaralah lebih pelan.|说慢一点。
+2019|战斗|v|Mereka bertempur dengan gagah.|他们英勇战斗。
+2020|涉及；使卷入|v|Kasus itu melibatkan banyak orang.|那案子牵涉很多人。
+2021|云|n|Awan di langit sangat tebal.|天上的云很厚。
+2022|被迫；只好|adv|Dia terpaksa tinggal.|他只好留下。
+2023|管子|n|Pipa air itu bocor.|水管漏水。
+2024|组织|n|Organisasi itu berdiri tahun lalu.|那个组织去年成立。
+2025|符号；象征|n|Simbol itu ada di pintu.|门上有个符号。
+2026|服装；戏服|n|Kostum itu dibuat sendiri.|那戏服是自己做的。
+2027|DROP
+2028|增加；上升|v|Jumlah itu meningkat cepat.|数量增长很快。
+2029|抱怨|v|Dia mengeluh tentang pekerjaan.|他抱怨工作。
+2030|神秘|adj|Kejadian itu misterius.|那件事很神秘。
+2031|土豆|n|Kentang itu digoreng.|土豆被炸了。
+2032|DROP
+2033|三个人一起|adv|Mereka pergi bertiga.|他们三个人一起去。
+2034|最喜欢的|n|Makanan favorit saya nasi goreng.|我最喜欢的食物是炒饭。
+2035|营地|n|Kamp itu ada di tepi sungai.|营地在河边。
+2036|有限；受限|adj|Waktu itu sangat terbatas.|时间很有限。
+2037|雕像|n|Patung itu berdiri di tengah.|雕像立在中央。
+2038|锋利；敏锐|adj|Pisau itu sangat tajam.|那刀很锋利。
+2039|到来；到达|n|Kedatangan dia ditunggu semua.|大家都等着他来。
+2041|送；护送|v|Dia mengantar saya ke stasiun.|他送我到车站。
+2042|违规；侵犯|n|Pelanggaran itu dicatat.|违规被记录下来。
+2043|首要；总理|adj|Menteri perdana itu terpilih.|那位总理当选了。
+2044|DROP
+2045|账户；账单|n|Rekening bank itu sudah ditutup.|那个银行账户已经关闭。
+2047|航行|v|Perahu itu berlayar ke utara.|船向北航行。
+2048|核心；核|n|Inti masalah itu sederhana.|问题的核心很简单。
+2049|增加|v|Jumlah itu bertambah setiap hari.|数量每天增加。
+2050|秘书|n|Sekretaris itu mengatur jadwal.|秘书安排日程。
+2051|影响|n|Pengaruh dia cukup besar.|他的影响相当大。
+2052|挑战|n|Tantangan itu harus diterima.|挑战必须接受。
+2053|利用|v|Dia memanfaatkan waktu itu.|他利用了那段时间。
+2054|陷阱|n|Jebakan itu sudah dipasang.|陷阱已经布好。
+2055|箭|n|Panah itu meleset.|箭射偏了。
+2056|绵羊|n|Domba itu makan rumput.|绵羊吃草。
+2058|骑士|n|Ksatria itu menunggang kuda.|骑士骑着马。
+2059|传达；表达|v|Dia menyampaikan pesan itu.|他传达了那个消息。
+2061|屏幕；帆|n|Layar ponsel itu retak.|手机屏幕裂了。
+2062|最近|adv|Baru-baru ini dia pindah.|最近他搬家了。
+2063|时刻；瞬间|n|Momen itu tidak terlupakan.|那一刻难以忘怀。
+2064|租金；租|n|Sewa rumah itu mahal.|房租很贵。
+2065|文字；作品|n|Tulisan dia rapi sekali.|他的字很整齐。
+2066|非常；太|adv|Buku itu amat menarik.|那本书非常吸引人。
+2067|治愈；治好|v|Obat itu menyembuhkan luka.|那药治好了伤。
+2068|有天赋|adj|Dia berbakat di bidang musik.|他在音乐方面有天赋。
+2069|信众；人类|n|Umat manusia butuh air.|人类需要水。
+2070|掌权；有权力|v|Dia berkuasa selama sepuluh tahun.|他掌权十年。
+2071|咬|v|Anjing itu menggigit kakinya.|狗咬了他的腿。
+2072|风景；景色|n|Pemandangan di sana indah.|那里的风景很美。
+2073|愤怒|n|Kemarahan dia meledak.|他的怒火爆发了。
+2074|揭示；表达|v|Dia mengungkapkan perasaannya.|他说出了自己的感受。
+2075|群体；阶层|n|Kaum muda lebih bebas.|年轻人更自由。
+2076|一对|n|Sepasang sepatu itu baru.|那双鞋是新的。
+2077|毛；羽毛|n|Bulu kucing itu lembut.|猫毛很软。
+2078|被发出；被开除|v|Surat itu dikeluarkan resmi.|文件正式发出。
+2079|落后；错过|n|Ketinggalan itu membuat dia sedih.|错过让他很难过。
+2080|团结；合一|v|Mereka bersatu melawan itu.|他们团结起来对抗。
+2081|腰带；安全带|n|Sabuk pengaman itu penting.|安全带很重要。
+2082|明智；智慧|adj|Keputusan itu bijaksana.|那个决定很明智。
+2083|豪华；奢侈|adj|Hotel itu sangat mewah.|那家酒店很豪华。
+2084|缺少；缺点|n|Kekurangan itu bisa diperbaiki.|缺点可以改正。
+2086|影响|v|Hujan itu mempengaruhi rencana.|下雨影响了计划。
+2087|进步；进展|n|Kemajuan itu terlihat jelas.|进步很明显。
+2088|鲨鱼|n|Hiu itu berenang di laut.|鲨鱼在海里游。
+2089|负面；负|adj|Hasil tes itu negatif.|检测结果是阴性。
+2090|条件；要求|n|Syarat itu harus dipenuhi.|条件必须满足。
+2091|出席者；听众|n|Hadirin dimohon tenang.|请各位安静。
+2093|大约；估计|adv|Kira-kira dua jam lagi.|大概还要两小时。
+2094|山区；山脉|n|Pegunungan itu sangat tinggi.|那片山脉很高。
+2095|由…制成|v|Meja itu terbuat dari kayu.|那桌子是木头做的。
+2096|被卖；出售|v|Rumah itu sudah dijual.|那房子已经卖了。
+2097|外套；夹克|n|Jaket itu terlalu tebal.|那外套太厚。
+2098|运输；发货|n|Pengiriman itu memakan tiga hari.|运输需要三天。
+2099|转动；播放|v|Dia memutar film itu.|他播放了那部电影。
+2100|双胞胎；相同|adj|Mereka anak kembar.|他们是双胞胎。
+2101|自私|adj|Dia terlalu egois.|他太自私了。
+2102|沙漠|n|Gurun itu sangat panas.|沙漠非常热。
+2103|圈；笼子|n|Kandang ayam itu di belakang.|鸡圈在后面。
+2104|坟墓|n|Kuburan itu ada di bukit.|坟墓在山上。
+2105|接；迎接|v|Dia menjemput saya di stasiun.|他到车站接我。
+2106|一套；组|n|Set itu terdiri dari tiga bagian.|那套有三部分。
+2107|杂志|n|Majalah itu terbit bulanan.|那杂志每月出版。
+2108|财务；财政|n|Keuangan keluarga itu baik.|家里财务状况不错。
+2109|表亲；堂亲|n|Sepupu saya tinggal di desa.|我表亲住在村里。
+2110|广告|n|Iklan itu muncul di layar.|那广告出现在屏幕上。
+2111|面具|n|Topeng itu dipakai saat pesta.|那面具在派对上戴。
+2112|被诅咒；该死|adj|Tempat itu terkutuk.|那个地方被诅咒了。
+2113|模式；图案|n|Pola itu berulang terus.|那个模式不断重复。
+2114|令人失望|adj|Hasil itu mengecewakan.|那个结果令人失望。
+2115|建议|v|Dia menyarankan saya membaca.|他建议我读书。
+2116|超过|v|Jumlah itu melebihi batas.|数量超过了上限。
+2117|修理；改正|v|Perbaiki dulu tulisanmu.|先改好你的字。
+2118|庆典；庆祝|n|Perayaan itu diadakan meriah.|庆典办得很热闹。
+2119|有颜色；彩色|adj|Bunga itu berwarna merah.|那花是红色的。
+2120|如果；假如|conj|Seandainya saya tahu, saya akan datang.|要是我知道，我就来了。
+2121|大；盛大|adj|Hari raya itu penuh suka cita.|节日里充满欢乐。
+2122|撞；碰撞|v|Mobil itu menabrak pohon.|车撞到了树上。
+2123|牺牲|n|Pengorbanan itu tidak sia-sia.|那牺牲没有白费。
+2124|双倍；双重|adj|Harga itu naik ganda.|价格涨了一倍。
+2125|行；排|n|Baris pertama itu kosong.|第一排是空的。
+2126|技术；技巧|n|Teknik itu perlu dikuasai.|那技巧需要掌握。
+2127|传统；习俗|n|Tradisi itu masih dijaga.|那传统还在保持。
+2128|减少|v|Dia mengurangi makan gula.|他减少了吃糖。
+2129|对了；顺便说|part|Omong-omong, kamu jadi datang?|对了，你来吗？
+2130|巷子；走廊|n|Lorong itu gelap sekali.|那条巷子很黑。
+2131|搭乘；顺风车|n|Tumpangan itu sangat membantu.|那趟顺风车帮了大忙。
+2132|农民|n|Petani itu bekerja di sawah.|农民在田里干活。
+2133|追捕；追逐|v|Mereka memburu penjahat itu.|他们追捕那名罪犯。
+2134|表演；登场|v|Dia tampil dengan percaya diri.|他自信地登场。
+2135|钢|n|Baja itu sangat kuat.|钢非常坚固。
+2136|说；聊天|v|Ngomong saja, jangan malu.|说吧，别害羞。
+2137|伪装；冒充|v|Dia menyamar sebagai pedagang.|他伪装成商人。
+2138|单一；唯一|adj|Anak tunggal itu dimanja.|独生子女被宠坏了。
+2140|总共；全部|n|Total biaya itu seratus ribu.|总费用十万。
+2141|阶段|n|Tahap pertama sudah selesai.|第一阶段已经完成。
+2143|训练；培训|v|Dia melatih tim itu.|他训练那支队伍。
+2144|巢；窝|n|Sarang burung itu di dahan.|鸟巢在树枝上。
+2145|使成为|v|Dia menjadikan itu contoh.|他把那当作榜样。
+2146|工业；行业|n|Industri itu berkembang cepat.|那个行业发展很快。
+2147|解决办法|n|Solusi itu cukup sederhana.|解决办法相当简单。
+2148|DROP
+2149|裁判；评委|n|Juri itu menilai dengan adil.|评委评分公正。
+2150|需要；需求|n|Kebutuhan itu harus dipenuhi.|需求必须满足。
+2151|被选中|v|Dia terpilih sebagai ketua.|他被选为主席。
+2152|汽油|n|Bensin mobil itu habis.|车里的油用完了。
+2153|溶解；深夜|adj|Gula itu larut di air.|糖溶在水里。
+2154|半；半决赛|n|Babak semi itu sengit.|半决赛很激烈。
+2155|账单|n|Tagihan itu belum dibayar.|账单还没付。
+2156|师；部门|n|Divisi itu bekerja sendiri.|那个部门独立工作。
+2157|舞蹈|n|Tarian itu berasal dari Bali.|那支舞来自巴厘岛。
+2158|陷阱；圈套|n|Perangkap itu tidak mempan.|那个陷阱没起作用。
+2159|同时；一下子|adv|Dia mengerjakan dua hal sekaligus.|他同时做两件事。
+2160|国际|adj|Pertemuan itu bersifat internasional.|那次会议是国际性的。
+2161|首先|adv|Pertama-tama, baca soalnya.|首先，读题。
+2162|温度|n|Suhu hari ini turun.|今天气温下降了。
+2163|环游；四处转|v|Kami berkeliling kota.|我们在城里转了转。
+2164|放下；降低|v|Dia menurunkan harga itu.|他降低了价格。
+2166|埃及|n|Dia tinggal di Mesir.|他住在埃及。
+2167|游泳|n|Renang itu olahraga favorit saya.|游泳是我最爱的运动。
+2168|敲；敲门|v|Dia mengetuk pintu tiga kali.|他敲了三下门。
+2169|必须；一定|adv|Kamu mesti belajar.|你必须学习。
+2170|事件；事故|n|Insiden itu diselidiki.|那起事件正在调查。
+2171|实验室|n|Laboratorium itu buka pagi.|实验室早上开放。
+2172|销售|n|Penjualan bulan ini naik.|本月销售上升。
+2173|盖子；结尾|n|Penutup botol itu hilang.|瓶盖丢了。
+2174|图书馆|n|Perpustakaan itu sangat tenang.|图书馆很安静。
+2175|命令|v|Dia memerintahkan kami menunggu.|他命令我们等着。
+2176|稀有；罕见|adj|Barang itu sangat langka.|那东西很稀有。
+2177|翻译；译员|n|Penerjemah itu bekerja cepat.|那位译员工作很快。
+2178|尾巴|n|Ekor kucing itu panjang.|猫尾巴很长。
+2179|对面；彼岸|n|Rumah itu di seberang jalan.|那房子在马路对面。
+2180|被留下；被抛弃|v|Dia ditinggalkan oleh temannya.|他被朋友抛弃了。
+2181|演员|n|Aktor itu sangat terkenal.|那位演员很有名。
+2182|仪式；典礼|n|Upacara itu dimulai pukul tujuh.|仪式七点开始。
+2183|仆人；奴仆|n|Hamba itu bekerja di istana.|仆人在王宫干活。
+2184|路线|n|Rute itu paling pendek.|那条路线最短。
+2185|平静；安宁|n|Kedamaian desa itu terasa.|能感受到村里的宁静。
+2186|治疗；医疗|n|Pengobatan itu memakan biaya.|治疗需要花钱。
+2187|通过；横穿|n|Jalur lintas itu ramai.|那条通道很热闹。
+2188|折叠|v|Lipat kertas itu jadi dua.|把纸对折。
+2189|被感染|v|Dia terinfeksi virus itu.|他感染了那种病毒。
+2190|玩耍；嬉戏|v|Anak-anak bermain-main di halaman.|孩子们在院子里玩。
+2191|会议；庭审|n|Sidang itu ditunda besok.|庭审推迟到明天。
+2192|制造者；作者|n|Pembuat film itu terkenal.|那部电影的制作者很有名。
+2193|候选人；准|adj|Calon pembeli itu datang.|那位准买家来了。
+2194|获得|v|Dia memperoleh izin itu.|他获得了许可。
+2195|产品|n|Produk itu sudah terjual habis.|那产品已经卖光。
+2196|工资|n|Gaji dia naik tahun ini.|他今年涨工资了。
+2197|依赖；取决于|v|Itu bergantung pada cuaca.|那取决于天气。
+2198|政府；统治|n|Pemerintahan baru itu dilantik.|新政府已就职。
+2199|句子|n|Kalimat itu sulit dipahami.|那句话很难懂。
+2200|骄傲；傲慢|adj|Dia sombong karena kaya.|他因为有钱而傲慢。
+2202|轮到；顺序|n|Sekarang giliran kamu.|现在轮到你了。
+2203|被填满；挤满|v|Ruangan itu dipenuhi orang.|房间挤满了人。
+2204|救星；救援者|n|Dia menjadi penyelamat kami.|他成了我们的救星。
+2205|纹身|n|Tato itu ada di lengannya.|纹身在他的手臂上。
+2206|被冒犯；介意|adj|Dia tersinggung oleh ucapan itu.|他被那话冒犯了。
+2207|正面；阳性|adj|Hasil tes itu positif.|检测结果是阳性。
+2208|旅行；出行|v|Mereka bepergian ke luar kota.|他们去外地旅行。
+2209|在线；线上|adj|Toko itu buka online.|那家店线上营业。
+2210|性的|adj|Kekerasan seksual itu dilarang.|性暴力是被禁止的。
+2211|债务；欠款|n|Hutang itu harus dibayar.|债务必须还。
+2212|独特；少见|adj|Desain itu sangat unik.|那个设计很独特。
+2213|吵闹|adj|Jalan itu berisik sekali.|那条路很吵。
+2214|开车；驾驶|v|Dia menyetir mobil sendiri.|他自己开车。
+2215|数学|n|Dia belajar matematika.|他学数学。
+2216|争论；辩论|v|Mereka berdebat soal itu.|他们为那事争论。
+2217|假如；如果|conj|Andai saya tahu, saya akan datang.|要是我知道，我就来了。
+2218|字母；字|n|Huruf pertama itu besar.|第一个字母是大写的。
+2219|犁；劫持|v|Bajak laut itu menyerang kapal.|海盗袭击了船。
+2220|被打开；开张|v|Toko itu dibuka pagi.|那家店早上开门。
+2221|昆虫|n|Serangga itu banyak di malam hari.|夜里虫子很多。
+2222|被写；写成|v|Surat itu ditulis dengan rapi.|那封信写得很工整。
+2223|利益；重要性|n|Kepentingan umum harus didahulukan.|公共利益优先。
+2224|头衔；学位|n|Dia mendapat gelar sarjana.|他拿到了学士学位。
+2225|住宿；过夜|v|Kami menginap di hotel.|我们在旅馆过夜。
+2226|驾驶；骑|v|Dia mengendarai motor.|他骑摩托车。
+2227|饵；诱饵|n|Umpan itu dipakai memancing.|那饵用来钓鱼。
+2228|把手；抓握|n|Pegangan itu longgar.|把手松了。
+2229|高等学校|n|Perguruan tinggi itu negeri.|那所高校是公立的。
+2230|反对；抵抗|v|Dia menentang rencana itu.|他反对那个计划。
+2231|破碎；爆发|v|Gelas itu pecah.|杯子碎了。
+2232|以为；料想|v|Saya menyangka dia datang.|我以为他会来。
+2233|存在；有|v|Di sana terdapat banyak toko.|那里有很多店。
+2234|控制；检查|v|Dia mengontrol semua mesin.|他检查所有机器。
+2235|护士；修女|n|Suster itu membantu dokter.|护士协助医生。
+2236|注定|v|Mereka ditakdirkan bertemu.|他们注定会相遇。
+2237|警告；提醒|v|Dia memperingatkan saya.|他提醒了我。
+2238|战士；斗士|n|Pejuang itu tidak menyerah.|那位战士不屈服。
+2239|话语；致辞|n|Ucapan dia sangat singkat.|他的致辞很短。
+2241|纽带；束缚|n|Ikatan itu sangat kuat.|那纽带很牢固。
+2242|斗殴；打架|n|Perkelahian itu segera dihentikan.|斗殴很快被制止。
+2243|敏感|adj|Topik itu sangat sensitif.|那个话题很敏感。
+2244|离婚|v|Mereka bercerai tahun lalu.|他们去年离婚了。
+2245|悲伤|n|Kesedihan itu tidak mudah hilang.|那悲伤不易消散。
+2246|技术性的|adj|Masalah itu bersifat teknis.|那问题是技术性的。
+2247|尖叫；喊叫|v|Dia menjerit karena takut.|他因为害怕而尖叫。
+2248|经典|adj|Lagu itu termasuk klasik.|那首歌算是经典。
+2249|头晕；糊涂|adj|Kepala saya pusing.|我头晕。
+2250|被救|v|Dia diselamatkan oleh warga.|他被居民救了。
+2251|官员|n|Pejabat itu hadir dalam acara.|那位官员出席活动。
+2252|时代|n|Zaman sekarang serba cepat.|现在这个时代什么都快。
+2253|年少；初级|adj|Dia masih junior di kantor.|他在公司还是新人。
+2254|失败|n|Kegagalan itu menjadi pelajaran.|那次失败成了教训。
+2255|感激；庆幸|v|Saya bersyukur atas semuanya.|我对一切心怀感激。
+2256|吃惊；惊讶|adj|Dia kaget saat mendengar itu.|他听到那事很吃惊。
+2257|喷气式飞机|n|Jet itu terbang tinggi.|那架喷气机飞得很高。
+2258|演讲；讲话|n|Pidato itu berlangsung satu jam.|演讲持续了一小时。
+2259|同时；伴随|adv|Mereka datang bersamaan.|他们同时到来。
+2260|水平；等级|n|Level dia sudah tinggi.|他的水平已经很高。
+2261|代表|v|Dia mewakili sekolah kami.|他代表我们学校。
+2262|不安；烦躁|adj|Dia gelisah menunggu hasilnya.|他不安地等着结果。
+2263|阿门|part|Mereka menjawab amin bersama.|他们一起回答阿门。
+2264|难道；可能吗|part|Mungkinkah dia lupa?|他会不会忘了？
+2265|寒冷；着凉|adj|Saya kedinginan di luar.|我在外面很冷。
+2266|乳房；胸部|n|Payudara ibu menyusui bayi.|母亲哺乳婴儿。
+2267|轮胎；带|n|Ban mobil itu kempes.|车胎瘪了。
+2268|细；光滑；精细|adj|Kain itu sangat halus.|那布料很细滑。
+2269|成瘾者|n|Pecandu itu butuh bantuan.|成瘾者需要帮助。
+2270|统治者；掌权者|n|Penguasa itu sangat berkuasa.|那位统治者权力很大。
+2271|文章；条款|n|Artikel itu menarik dibaca.|那篇文章值得读。
+2272|被抚养；长大|v|Dia dibesarkan di desa.|他在村里长大。
+2273|熟悉；亲密|adj|Mereka sudah akrab.|他们已经很熟。
+2274|评价；评估|v|Dia menilai karya itu.|他评价那件作品。
+2275|一会儿；片刻|adv|Tunggu sejenak dulu.|先等一会儿。
+2276|现代|adj|Gedung itu bergaya modern.|那栋楼是现代风格。
+2277|第四|num|Ini kali keempat saya ke sana.|这是我第四次去那里。
+2278|穿透；穿过|v|Peluru itu menembus kaca.|子弹穿过了玻璃。
+2279|疫情；瘟疫|n|Wabah itu menyebar cepat.|疫情传播很快。
+2280|令人担忧|adj|Keadaan itu mengkhawatirkan.|情况令人担忧。
+2281|缺陷；残疾|n|Cacat itu sejak lahir.|那是先天的缺陷。
+2282|黏；泥泞|adj|Tanah itu liat sekali.|那土很黏。
+2283|例如；比如|adv|Misalnya, kamu bisa datang besok.|比如，你明天可以来。
+2284|身份；状态|n|Status dia sudah berubah.|他的身份变了。
+2285|冒险|n|Petualangan itu penuh risiko.|那次冒险充满风险。
+2286|唱（某歌）|v|Dia menyanyikan lagu itu.|他唱了那首歌。
+2288|承认；供认|n|Pengakuan itu dibuat resmi.|那份供认是正式的。
+2289|弱点；缺点|n|Kelemahan dia adalah malas.|他的缺点是懒。
+2290|陆地；陆|adj|Jalur darat itu lebih cepat.|陆路更快。
+2291|作弊；不诚实|adj|Dia curang dalam ujian.|他考试作弊。
+2292|战士；格斗者|n|Petarung itu sangat kuat.|那位格斗者很强。
+2293|项链|n|Kalung itu pemberian ibu.|那项链是妈妈送的。
+2294|样本；样品|n|Sampel itu sudah diuji.|样品已经检测。
+2295|装；假装|adj|Dia sok pintar.|他装聪明。
+2296|分开；分离|v|Dia memisahkan dua hal itu.|他把两件事分开。
+2297|被摧毁|v|Bangunan itu dihancurkan.|那栋建筑被拆了。
+2298|认真；真正|adv|Dia belajar sungguh-sungguh.|他学习很认真。
+2299|整夜|adv|Kami bekerja semalaman.|我们干了一整夜。
+2300|贸易；商业|n|Perdagangan itu berjalan lancar.|贸易很顺利。
+2301|监督；监管|n|Pengawasan itu diperketat.|监管加强了。
+2302|反应|n|Reaksi dia sangat cepat.|他反应很快。
+2303|香甜；熟睡|adv|Dia tidur nyenyak.|他睡得很香。
+2304|借|v|Dia meminjam buku saya.|他借了我的书。
+2305|被打扰；中断|adj|Kerja dia terganggu.|他的工作被打断了。
+2306|流；流派|n|Aliran sungai itu deras.|河水很急。
+2307|猜；推测|v|Dia menebak jawaban itu.|他猜中了那个答案。
+2308|一会儿；片刻|adv|Dia diam sesaat.|他沉默了一会儿。
+2309|被想要；期望|adj|Hasil itu sesuai yang diinginkan.|结果符合预期。
+2310|金属|n|Logam itu berkilau.|金属闪闪发亮。
+2311|DROP
+2312|栅栏；围栏|n|Pagar itu sudah rusak.|栅栏已经坏了。
+2313|事业；职业|n|Karir dia terus naik.|他的事业不断上升。
+2314|金发|adj|Rambut dia pirang.|她的头发是金色的。
+2315|可疑|adj|Orang itu mencurigakan.|那人很可疑。
+2316|相关；有关|adj|Hal itu terkait dengan ini.|那事和这个有关。
+2317|被使用；被穿|v|Baju itu dipakai setiap hari.|那件衣服天天穿。
+2318|沟通；交流|v|Mereka berkomunikasi lewat surat.|他们用信件交流。
+2319|进攻；袭击|n|Penyerangan itu terjadi malam.|袭击发生在夜里。
+2320|音调；语气|n|Nada bicara dia keras.|他说话语气很冲。
+2321|活动|n|Kegiatan itu diadakan rutin.|那活动定期举行。
+2322|DROP
+2323|奖牌|n|Dia mendapat medali emas.|他得了金牌。
+2324|员工；职员|n|Staf toko itu ramah.|店员很热情。
+2325|报告；报到|v|Dia melapor kepada atasan.|他向上司报告。
+2326|嫉妒|adj|Dia iri dengan temannya.|他嫉妒朋友。
+2327|胖|adj|Orang itu terlalu gendut.|那人太胖了。
+2328|最近的|adj|Toko terdekat ada di sana.|最近的店在那边。
+2329|教；学|v|Ajar saya cara memasak.|教我做菜吧。
+2330|赶走；驱逐|v|Mereka mengusir orang itu.|他们把那人赶走了。
+2331|贵族|n|Bangsawan itu tinggal di istana.|贵族住在王宫里。
+2332|毁灭；崩溃|n|Kehancuran itu sudah dekat.|毁灭已经临近。
+2333|山羊|n|Kambing itu makan rumput.|山羊吃草。
+2334|旁白；解说|n|Narator itu bicara pelan.|旁白说得很慢。
+2335|勇敢的人|n|Dia pemberani sejak kecil.|他从小就很勇敢。
+2336|DROP
+2337|低头；屈服|v|Dia menunduk dengan hormat.|他恭敬地低下头。
+2338|画画|v|Dia menggambar gunung.|他画了山。
+2339|访问；来访|n|Kunjungan itu berjalan lancar.|访问很顺利。
+2340|扔；投|v|Lempar bola itu ke saya.|把球扔给我。
+2341|牧场；养殖|n|Peternakan itu sangat besar.|那个牧场很大。
+2342|内存；记忆|n|Memori ponsel itu penuh.|手机内存满了。
+2343|发现；发明|n|Penemuan itu mengubah dunia.|那项发明改变了世界。
+2344|眼镜|n|Kacamata dia sudah pecah.|他的眼镜已经碎了。
+2345|回合；阶段|n|Babak kedua lebih seru.|第二回合更精彩。
+2346|DROP
+2347|药品；药物|n|Obat-obatan itu disimpan rapat.|那些药品存得很严。
+2348|床|n|Ranjang itu terlalu keras.|那床太硬了。
+2349|领导；管理层|n|Pimpinan itu memberikan arahan.|领导做了指示。
+2350|有罪；造孽|v|Dia merasa berdosa.|他觉得自己有罪。
+2351|假期；放假|n|Hari libur itu kami ke pantai.|放假那天我们去海边。
+2352|战争|n|Peperangan itu merusak segalanya.|战争毁了一切。
+2353|压力；紧张|n|Stres kerja itu berbahaya.|工作压力很危险。
+2354|整体；全部|n|Keseluruhan itu harus dilihat.|要看整体。
+2355|巡演；旅游|n|Tur itu berlangsung dua minggu.|巡演持续两周。
+2356|硬币|n|Koin itu jatuh di lantai.|硬币掉在地上。
+2357|匆忙|adv|Jangan buru-buru, pelan saja.|别急，慢慢来。
+2359|想要；将要|adv|Dia hendak pergi sekarang.|他现在想走。
+2360|邀请；请柬|n|Undangan itu sudah dikirim.|请柬已经发出。
+2361|草地；原野|n|Padang rumput itu luas.|那片草原很大。
+2362|广播；播出|n|Siaran itu dimulai malam.|广播晚上开始。
+2363|物种|n|Spesies itu sudah langka.|那个物种已经稀有。
+2364|面对面；对面|v|Mereka berhadapan di meja.|他们在桌前面对面。
+2365|举办派对；欢庆|v|Mereka berpesta sampai malam.|他们庆祝到晚上。
+2366|一半|n|Separuh uang itu sudah habis.|一半的钱已经花完。
+2367|存储；保管|n|Penyimpanan data itu aman.|数据存储很安全。
+2368|像（口语）|prep|Dia kayak ayahnya.|他像他爸爸。
+2369|若干；一些|n|Sejumlah orang sudah datang.|一些人已经到了。
+2370|监督者；监考|n|Pengawas itu berjalan mengelilingi.|监考在四处走动。
+2371|喝（某物）|v|Dia meminum obat itu.|他喝了那药。
+2372|分别；告别|n|Perpisahan itu sangat mengharukan.|那次告别很感人。
+2373|背；背部|n|Punggung saya sakit.|我背疼。
+2374|标准|n|Standar itu harus dijaga.|标准必须保持。
+2375|蜡烛|n|Lilin itu sudah meleleh.|蜡烛已经化了。
+2376|差点；几乎|adv|Dia nyaris jatuh.|他差点摔倒。
+2377|DROP
+2378|星系|n|Galaksi itu sangat besar.|那个星系非常大。
+2379|穿越；横穿|v|Mereka melintasi jembatan itu.|他们穿过那座桥。
+2380|说出；列举|v|Sebutkan nama mereka satu per satu.|把他们的名字一个个说出来。
+2381|坚持；坚称|v|Dia bersikeras pada pendapatnya.|他坚持自己的看法。
+2382|针|n|Jarum itu sangat kecil.|那根针很小。
+2383|憎恨；仇恨|n|Kebencian itu tidak menyelesaikan.|仇恨解决不了问题。
+2384|博物馆|n|Museum itu buka hari Selasa.|博物馆周二开放。
+2385|倒塌；崩溃|v|Gedung itu runtuh.|那栋楼倒塌了。
+2386|冲破；突围|v|Mereka menerobos barisan.|他们冲破了队列。
+2387|财产；属性|n|Properti itu milik keluarga.|那财产属于家族。
+2388|新闻界；媒体|n|Pers memberitakan kejadian itu.|媒体报道了这件事。
+2389|提供；准备|v|Dia menyediakan tempat duduk.|他提供了座位。
+2390|边缘；边|n|Dia duduk di tepi sungai.|他坐在河边。
+2391|重力|n|Gravitasi bumi menarik semua.|地球引力吸引一切。
+2392|协议；礼仪|n|Protokol itu harus diikuti.|礼仪必须遵守。
+2393|做好准备|v|Mereka bersiap-siap menghadapi itu.|他们做好准备面对那件事。
+2394|处女|n|Dia masih perawan.|她还是处女。
+2395|程序；流程|n|Prosedur itu cukup panjang.|流程相当长。
+2396|捆；系；纽带|v|Ikat barang itu dengan tali.|用绳子把那东西捆好。

@@ -1,0 +1,17 @@
+# Android / Gradle
+kataid-android/.gradle/
+kataid-android/.kotlin/
+kataid-android/build/
+kataid-android/app/build/
+kataid-android/local.properties
+kataid-android/keystore/
+
+# Local downloads and build output
+/tts/
+/kataid-images/
+/dist/
+
+# Data pipeline: raw dictionaries are re-downloadable, build/ is regenerated
+kataid-data/raw/
+kataid-data/build/
+kataid-data/scripts/__pycache__/

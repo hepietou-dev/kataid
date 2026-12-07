@@ -1,0 +1,552 @@
+[
+ {
+  "w": "rumah",
+  "zh": "房子；家",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Rumah saya dekat sekolah.",
+  "exz": "我家离学校很近。",
+  "img": "house",
+  "note": ""
+ },
+ {
+  "w": "sekolah",
+  "zh": "学校",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Anak-anak pergi ke sekolah.",
+  "exz": "孩子们去上学。",
+  "img": "school building",
+  "note": ""
+ },
+ {
+  "w": "kantor",
+  "zh": "办公室；公司",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kantor saya di lantai tiga.",
+  "exz": "我的办公室在三楼。",
+  "img": "office building",
+  "note": ""
+ },
+ {
+  "w": "toko",
+  "zh": "商店",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Toko itu buka sampai malam.",
+  "exz": "那家店开到晚上。",
+  "img": "shop store",
+  "note": "汉语借词（闽南语「土庫」）"
+ },
+ {
+  "w": "pasar",
+  "zh": "市场；集市",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Ibu belanja di pasar.",
+  "exz": "妈妈在市场买东西。",
+  "img": "market",
+  "note": ""
+ },
+ {
+  "w": "rumah sakit",
+  "zh": "医院",
+  "pos": "phr",
+  "unit": 8,
+  "ex": "Dia bekerja di rumah sakit.",
+  "exz": "他在医院工作。",
+  "img": "hospital",
+  "note": ""
+ },
+ {
+  "w": "bank",
+  "zh": "银行",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Saya menabung di bank.",
+  "exz": "我在银行存款。",
+  "img": "bank building",
+  "note": ""
+ },
+ {
+  "w": "hotel",
+  "zh": "酒店",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Hotel ini dekat pantai.",
+  "exz": "这家酒店靠近海边。",
+  "img": "hotel",
+  "note": ""
+ },
+ {
+  "w": "restoran",
+  "zh": "餐厅",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Restoran itu selalu penuh.",
+  "exz": "那家餐厅总是满座。",
+  "img": "restaurant",
+  "note": ""
+ },
+ {
+  "w": "masjid",
+  "zh": "清真寺",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Masjid itu besar dan indah.",
+  "exz": "那座清真寺又大又漂亮。",
+  "img": "mosque",
+  "note": ""
+ },
+ {
+  "w": "gereja",
+  "zh": "教堂",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Gereja itu di ujung jalan.",
+  "exz": "那座教堂在路尽头。",
+  "img": "church",
+  "note": ""
+ },
+ {
+  "w": "stasiun",
+  "zh": "车站",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Stasiun kereta ada di utara kota.",
+  "exz": "火车站在城北。",
+  "img": "train station",
+  "note": ""
+ },
+ {
+  "w": "terminal",
+  "zh": "客运站；终点站",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Bus berangkat dari terminal.",
+  "exz": "大巴从客运站发车。",
+  "img": "bus terminal",
+  "note": ""
+ },
+ {
+  "w": "bandara",
+  "zh": "机场",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Bandara ini sangat sibuk.",
+  "exz": "这座机场非常繁忙。",
+  "img": "airport",
+  "note": ""
+ },
+ {
+  "w": "pelabuhan",
+  "zh": "港口",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kapal itu masuk pelabuhan.",
+  "exz": "那艘船进港了。",
+  "img": "harbor port",
+  "note": ""
+ },
+ {
+  "w": "jalan",
+  "zh": "路；道路；走",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Jalan ini macet.",
+  "exz": "这条路堵车。",
+  "img": "road street",
+  "note": "也作动词“走、步行”"
+ },
+ {
+  "w": "jalan raya",
+  "zh": "马路；公路",
+  "pos": "phr",
+  "unit": 8,
+  "ex": "Jalan raya itu lebar.",
+  "exz": "那条马路很宽。",
+  "img": "highway",
+  "note": ""
+ },
+ {
+  "w": "gang",
+  "zh": "巷子；胡同",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Rumah kami di dalam gang.",
+  "exz": "我们家在巷子里。",
+  "img": "alley",
+  "note": ""
+ },
+ {
+  "w": "jembatan",
+  "zh": "桥",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Jembatan itu panjang sekali.",
+  "exz": "那座桥非常长。",
+  "img": "bridge",
+  "note": ""
+ },
+ {
+  "w": "mobil",
+  "zh": "汽车",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Ayah mengendarai mobil.",
+  "exz": "爸爸开车。",
+  "img": "car",
+  "note": ""
+ },
+ {
+  "w": "motor",
+  "zh": "摩托车",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Dia naik motor ke kantor.",
+  "exz": "他骑摩托车去上班。",
+  "img": "motorcycle",
+  "note": ""
+ },
+ {
+  "w": "bus",
+  "zh": "公交车；大巴",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Saya naik bus setiap hari.",
+  "exz": "我每天坐公交。",
+  "img": "bus",
+  "note": ""
+ },
+ {
+  "w": "kereta",
+  "zh": "火车",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kereta ke Bandung cepat.",
+  "exz": "去万隆的火车很快。",
+  "img": "train",
+  "note": ""
+ },
+ {
+  "w": "pesawat",
+  "zh": "飞机",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Pesawat itu mendarat tepat waktu.",
+  "exz": "飞机准时降落。",
+  "img": "airplane",
+  "note": ""
+ },
+ {
+  "w": "kapal",
+  "zh": "船",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kami naik kapal ke pulau itu.",
+  "exz": "我们坐船去那座岛。",
+  "img": "ship boat",
+  "note": ""
+ },
+ {
+  "w": "sepeda",
+  "zh": "自行车",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Dia naik sepeda ke sekolah.",
+  "exz": "他骑自行车上学。",
+  "img": "bicycle",
+  "note": ""
+ },
+ {
+  "w": "taksi",
+  "zh": "出租车",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kami naik taksi dari bandara.",
+  "exz": "我们从机场坐出租车。",
+  "img": "taxi",
+  "note": ""
+ },
+ {
+  "w": "ojek",
+  "zh": "摩的（摩托载客）",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Saya pesan ojek online.",
+  "exz": "我叫了一辆网约摩的。",
+  "img": "motorbike taxi",
+  "note": ""
+ },
+ {
+  "w": "becak",
+  "zh": "三轮车",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Becak masih ada di kota ini.",
+  "exz": "这座城市还有三轮车。",
+  "img": "tricycle rickshaw",
+  "note": ""
+ },
+ {
+  "w": "naik",
+  "zh": "上；乘坐；上升",
+  "pos": "v",
+  "unit": 8,
+  "ex": "Saya naik bus nomor dua.",
+  "exz": "我坐二路公交。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "turun",
+  "zh": "下；下降；下车",
+  "pos": "v",
+  "unit": 8,
+  "ex": "Turun di sini, ya.",
+  "exz": "请在这里下车。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "berhenti",
+  "zh": "停；停止",
+  "pos": "v",
+  "unit": 8,
+  "ex": "Mobil itu berhenti di depan toko.",
+  "exz": "那辆车停在店门口。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jalan kaki",
+  "zh": "步行",
+  "pos": "phr",
+  "unit": 8,
+  "ex": "Saya jalan kaki ke pasar.",
+  "exz": "我步行去市场。",
+  "img": "walking",
+  "note": ""
+ },
+ {
+  "w": "kiri",
+  "zh": "左",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Belok kiri di perempatan.",
+  "exz": "在十字路口左转。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kanan",
+  "zh": "右",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Rumah itu di sebelah kanan.",
+  "exz": "那房子在右边。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lurus",
+  "zh": "直；笔直",
+  "pos": "adj",
+  "unit": 8,
+  "ex": "Jalan lurus terus seratus meter.",
+  "exz": "直走一百米。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "belok",
+  "zh": "转弯",
+  "pos": "v",
+  "unit": 8,
+  "ex": "Belok kanan setelah jembatan.",
+  "exz": "过桥后右转。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "dekat",
+  "zh": "近",
+  "pos": "adj",
+  "unit": 8,
+  "ex": "Stasiun itu dekat dari sini.",
+  "exz": "车站离这儿很近。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jauh",
+  "zh": "远",
+  "pos": "adj",
+  "unit": 8,
+  "ex": "Rumah sakit itu jauh.",
+  "exz": "那家医院很远。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "di",
+  "zh": "在（地点）",
+  "pos": "prep",
+  "unit": 8,
+  "ex": "Buku itu ada di tas.",
+  "exz": "那本书在包里。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ke",
+  "zh": "到；向（方向）",
+  "pos": "prep",
+  "unit": 8,
+  "ex": "Saya pergi ke kantor.",
+  "exz": "我去办公室。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "dari",
+  "zh": "从；来自",
+  "pos": "prep",
+  "unit": 8,
+  "ex": "Dia datang dari Surabaya.",
+  "exz": "他从泗水来。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "utara",
+  "zh": "北",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kota itu di sebelah utara.",
+  "exz": "那座城市在北边。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selatan",
+  "zh": "南",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Saya tinggal di bagian selatan kota.",
+  "exz": "我住在城南。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "timur",
+  "zh": "东",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Matahari terbit di timur.",
+  "exz": "太阳从东方升起。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "barat",
+  "zh": "西",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Angin bertiup dari barat.",
+  "exz": "风从西边吹来。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "atas",
+  "zh": "上；上面",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Kucing itu di atas meja.",
+  "exz": "猫在桌子上。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bawah",
+  "zh": "下；下面",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Sepatu itu di bawah tempat tidur.",
+  "exz": "鞋子在床底下。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "dalam",
+  "zh": "里；内部；深",
+  "pos": "adj",
+  "unit": 8,
+  "ex": "Dia ada di dalam rumah.",
+  "exz": "他在屋里。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "luar",
+  "zh": "外；外面",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Di luar sangat dingin.",
+  "exz": "外面很冷。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "depan",
+  "zh": "前；前面",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Tunggu di depan pintu.",
+  "exz": "在门口等。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "belakang",
+  "zh": "后；后面",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Silakan duduk di belakang.",
+  "exz": "请坐后面。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "samping",
+  "zh": "旁边",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Toko itu di samping bank.",
+  "exz": "那家店在银行旁边。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tengah",
+  "zh": "中间",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Meja itu di tengah ruangan.",
+  "exz": "桌子在房间中间。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "alamat",
+  "zh": "地址",
+  "pos": "n",
+  "unit": 8,
+  "ex": "Alamat rumahmu di mana?",
+  "exz": "你家地址在哪里？",
+  "img": null,
+  "note": ""
+ }
+]

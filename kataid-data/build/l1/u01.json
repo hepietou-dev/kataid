@@ -1,0 +1,402 @@
+[
+ {
+  "w": "selamat",
+  "zh": "平安；好（问候用语）",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Selamat pagi, Bu Guru.",
+  "exz": "老师早上好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pagi",
+  "zh": "早上",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Saya bangun pagi setiap hari.",
+  "exz": "我每天早上起床。",
+  "img": "sunrise morning",
+  "note": ""
+ },
+ {
+  "w": "siang",
+  "zh": "中午；白天",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Kami makan siang di kantor.",
+  "exz": "我们在办公室吃午饭。",
+  "img": "noon sun",
+  "note": ""
+ },
+ {
+  "w": "sore",
+  "zh": "下午（傍晚前）",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Sore ini saya jalan kaki.",
+  "exz": "今天下午我步行。",
+  "img": "afternoon sunset",
+  "note": ""
+ },
+ {
+  "w": "malam",
+  "zh": "晚上",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Malam ini hujan deras.",
+  "exz": "今晚雨下得很大。",
+  "img": "night city",
+  "note": ""
+ },
+ {
+  "w": "apa",
+  "zh": "什么",
+  "pos": "pron",
+  "unit": 1,
+  "ex": "Apa ini?",
+  "exz": "这是什么？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kabar",
+  "zh": "消息；近况",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Apa kabar?",
+  "exz": "你好吗？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "baik",
+  "zh": "好；良好",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Kabar saya baik.",
+  "exz": "我很好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "terima kasih",
+  "zh": "谢谢",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Terima kasih banyak.",
+  "exz": "非常感谢。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sama-sama",
+  "zh": "不客气",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Sama-sama, senang bisa membantu.",
+  "exz": "不客气，很高兴能帮忙。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "maaf",
+  "zh": "对不起；抱歉",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Maaf, saya terlambat.",
+  "exz": "抱歉，我迟到了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "permisi",
+  "zh": "打扰一下；借过",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Permisi, boleh saya lewat?",
+  "exz": "打扰一下，我可以过去吗？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selamat datang",
+  "zh": "欢迎",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Selamat datang di Indonesia.",
+  "exz": "欢迎来到印度尼西亚。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selamat tinggal",
+  "zh": "再见（对离开的人说）",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Selamat tinggal, sampai jumpa.",
+  "exz": "再见，回头见。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sampai jumpa",
+  "zh": "再见",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Sampai jumpa besok.",
+  "exz": "明天见。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "silakan",
+  "zh": "请（客气地请对方做某事）",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Silakan duduk.",
+  "exz": "请坐。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tolong",
+  "zh": "请；劳驾；帮忙",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Tolong buka jendela itu.",
+  "exz": "请打开那扇窗。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "mohon",
+  "zh": "恳请；请求",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Mohon tunggu sebentar.",
+  "exz": "请稍等片刻。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ya",
+  "zh": "是；对",
+  "pos": "part",
+  "unit": 1,
+  "ex": "Ya, saya setuju.",
+  "exz": "是的，我同意。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tidak",
+  "zh": "不；没有",
+  "pos": "adv",
+  "unit": 1,
+  "ex": "Saya tidak tahu.",
+  "exz": "我不知道。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bukan",
+  "zh": "不是",
+  "pos": "adv",
+  "unit": 1,
+  "ex": "Ini bukan buku saya.",
+  "exz": "这不是我的书。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "iya",
+  "zh": "是的（口语）",
+  "pos": "part",
+  "unit": 1,
+  "ex": "Iya, benar sekali.",
+  "exz": "是的，完全正确。",
+  "img": null,
+  "note": "口语，正式场合用 ya"
+ },
+ {
+  "w": "halo",
+  "zh": "喂；你好（电话用语）",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Halo, ini siapa?",
+  "exz": "喂，是哪位？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "oke",
+  "zh": "好的；行",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Oke, tidak masalah.",
+  "exz": "好的，没问题。",
+  "img": null,
+  "note": "口语"
+ },
+ {
+  "w": "nama",
+  "zh": "名字",
+  "pos": "n",
+  "unit": 1,
+  "ex": "Nama saya Budi.",
+  "exz": "我的名字叫布迪。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kenal",
+  "zh": "认识；熟悉",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Saya kenal dia.",
+  "exz": "我认识他。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "senang",
+  "zh": "高兴；愉快",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Senang bertemu dengan Anda.",
+  "exz": "很高兴见到您。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bertemu",
+  "zh": "见面；遇见",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Kami bertemu di pasar.",
+  "exz": "我们在市场见面。",
+  "img": "meeting people",
+  "note": ""
+ },
+ {
+  "w": "jumpa",
+  "zh": "见面；会见",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Sampai jumpa lagi.",
+  "exz": "下次再见。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selamat tidur",
+  "zh": "晚安",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Selamat tidur, Mimpi indah.",
+  "exz": "晚安，做个好梦。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selamat makan",
+  "zh": "用餐愉快",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Selamat makan semuanya.",
+  "exz": "大家用餐愉快。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selamat ulang tahun",
+  "zh": "生日快乐",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Selamat ulang tahun, Ibu.",
+  "exz": "妈妈，生日快乐。",
+  "img": "birthday cake",
+  "note": ""
+ },
+ {
+  "w": "tidak apa-apa",
+  "zh": "没关系；不要紧",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Tidak apa-apa, lain kali saja.",
+  "exz": "没关系，下次再说。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sapa",
+  "zh": "打招呼；问候",
+  "pos": "v",
+  "unit": 1,
+  "ex": "Sapa dia dulu sebelum masuk.",
+  "exz": "先跟他打个招呼再进去。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ramah",
+  "zh": "友好；亲切",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Orang itu sangat ramah.",
+  "exz": "那个人非常友好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sopan",
+  "zh": "有礼貌；客气",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Anak itu sopan sekali.",
+  "exz": "那个孩子很有礼貌。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "resmi",
+  "zh": "正式",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Ini acara resmi.",
+  "exz": "这是正式活动。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "santai",
+  "zh": "轻松；随意",
+  "pos": "adj",
+  "unit": 1,
+  "ex": "Kita bicara santai saja.",
+  "exz": "我们随便聊聊吧。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pagi-pagi",
+  "zh": "一大早",
+  "pos": "adv",
+  "unit": 1,
+  "ex": "Pagi-pagi dia sudah berangkat.",
+  "exz": "一大早他就出发了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kabar baik",
+  "zh": "好消息",
+  "pos": "phr",
+  "unit": 1,
+  "ex": "Saya punya kabar baik.",
+  "exz": "我有个好消息。",
+  "img": null,
+  "note": ""
+ }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "w": "hari",
+  "zh": "天；日子",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Hari ini cuaca cerah.",
+  "exz": "今天天气晴朗。",
+  "img": "calendar day",
+  "note": ""
+ },
+ {
+  "w": "hari ini",
+  "zh": "今天",
+  "pos": "phr",
+  "unit": 5,
+  "ex": "Hari ini saya sibuk.",
+  "exz": "今天我很忙。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "besok",
+  "zh": "明天",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Besok kita bertemu.",
+  "exz": "我们明天见面。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kemarin",
+  "zh": "昨天",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Kemarin saya sakit.",
+  "exz": "昨天我生病了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lusa",
+  "zh": "后天",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Lusa saya ada ujian.",
+  "exz": "后天我有考试。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "minggu",
+  "zh": "星期；周",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Minggu depan saya libur.",
+  "exz": "下周我放假。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bulan",
+  "zh": "月；月份",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Bulan ini hujan terus.",
+  "exz": "这个月一直下雨。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tahun",
+  "zh": "年",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Tahun ini saya belajar bahasa Indonesia.",
+  "exz": "今年我学印尼语。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jam",
+  "zh": "小时；钟点",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Saya menunggu dua jam.",
+  "exz": "我等了两个小时。",
+  "img": "clock",
+  "note": ""
+ },
+ {
+  "w": "menit",
+  "zh": "分钟",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Tunggu sepuluh menit lagi.",
+  "exz": "再等十分钟。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "detik",
+  "zh": "秒",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Hanya beberapa detik.",
+  "exz": "只要几秒钟。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sekarang",
+  "zh": "现在",
+  "pos": "adv",
+  "unit": 5,
+  "ex": "Sekarang saya di rumah.",
+  "exz": "我现在在家。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tadi",
+  "zh": "刚才",
+  "pos": "adv",
+  "unit": 5,
+  "ex": "Tadi dia menelepon.",
+  "exz": "刚才他打了电话。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "nanti",
+  "zh": "待会儿；以后",
+  "pos": "adv",
+  "unit": 5,
+  "ex": "Nanti saya kabari kamu.",
+  "exz": "待会儿我告诉你。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Senin",
+  "zh": "星期一",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Hari Senin saya masuk kerja.",
+  "exz": "星期一我要上班。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Selasa",
+  "zh": "星期二",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Selasa ada kelas bahasa.",
+  "exz": "星期二有语言课。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Rabu",
+  "zh": "星期三",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Rabu sore saya olahraga.",
+  "exz": "星期三下午我运动。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Kamis",
+  "zh": "星期四",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Kamis ini saya ada rapat.",
+  "exz": "这个星期四我有会议。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Jumat",
+  "zh": "星期五",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Hari Jumat orang masuk masjid.",
+  "exz": "星期五人们去清真寺。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Sabtu",
+  "zh": "星期六",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Sabtu saya belanja ke pasar.",
+  "exz": "星期六我去市场买东西。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "Minggu",
+  "zh": "星期日",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Hari Minggu saya istirahat.",
+  "exz": "星期日我休息。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tanggal",
+  "zh": "日期",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Tanggal berapa hari ini?",
+  "exz": "今天是几号？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "akhir pekan",
+  "zh": "周末",
+  "pos": "phr",
+  "unit": 5,
+  "ex": "Akhir pekan ini kita ke pantai.",
+  "exz": "这个周末我们去海边。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "waktu",
+  "zh": "时间",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Tidak ada waktu lagi.",
+  "exz": "没有时间了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lama",
+  "zh": "久；长时间",
+  "pos": "adj",
+  "unit": 5,
+  "ex": "Sudah lama kita tidak bertemu.",
+  "exz": "我们很久没见了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sebentar",
+  "zh": "一会儿；片刻",
+  "pos": "adv",
+  "unit": 5,
+  "ex": "Tunggu sebentar, ya.",
+  "exz": "请等一会儿。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "segera",
+  "zh": "立刻；马上",
+  "pos": "adv",
+  "unit": 5,
+  "ex": "Dia segera pulang.",
+  "exz": "他马上回家。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "terlambat",
+  "zh": "迟到；晚",
+  "pos": "adj",
+  "unit": 5,
+  "ex": "Maaf saya terlambat.",
+  "exz": "抱歉我迟到了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tepat waktu",
+  "zh": "准时",
+  "pos": "phr",
+  "unit": 5,
+  "ex": "Dia selalu datang tepat waktu.",
+  "exz": "他总是准时到。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "awal",
+  "zh": "开始；初；早",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Awal bulan ini saya pindah rumah.",
+  "exz": "这个月初我搬家了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tengah hari",
+  "zh": "正午",
+  "pos": "phr",
+  "unit": 5,
+  "ex": "Tengah hari cuacanya panas.",
+  "exz": "正午天气很热。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tengah malam",
+  "zh": "午夜",
+  "pos": "phr",
+  "unit": 5,
+  "ex": "Tengah malam dia masih bekerja.",
+  "exz": "午夜他还在工作。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cuaca",
+  "zh": "天气",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Cuaca hari ini bagus.",
+  "exz": "今天天气很好。",
+  "img": "weather sky",
+  "note": ""
+ },
+ {
+  "w": "hujan",
+  "zh": "雨；下雨",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Di luar sedang hujan.",
+  "exz": "外面正在下雨。",
+  "img": "rain",
+  "note": ""
+ },
+ {
+  "w": "panas",
+  "zh": "热",
+  "pos": "adj",
+  "unit": 5,
+  "ex": "Hari ini sangat panas.",
+  "exz": "今天非常热。",
+  "img": "hot sun",
+  "note": ""
+ },
+ {
+  "w": "dingin",
+  "zh": "冷；凉",
+  "pos": "adj",
+  "unit": 5,
+  "ex": "Air ini dingin sekali.",
+  "exz": "这水非常凉。",
+  "img": "ice cold",
+  "note": ""
+ },
+ {
+  "w": "angin",
+  "zh": "风",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Angin hari ini kencang sekali.",
+  "exz": "今天风很大。",
+  "img": "wind",
+  "note": ""
+ },
+ {
+  "w": "musim",
+  "zh": "季节",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Di Indonesia ada dua musim.",
+  "exz": "印尼有两个季节。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cerah",
+  "zh": "晴朗",
+  "pos": "adj",
+  "unit": 5,
+  "ex": "Langit cerah hari ini.",
+  "exz": "今天天空晴朗。",
+  "img": "clear sky",
+  "note": ""
+ },
+ {
+  "w": "mendung",
+  "zh": "阴天",
+  "pos": "adj",
+  "unit": 5,
+  "ex": "Langitnya mendung.",
+  "exz": "天阴了。",
+  "img": "overcast clouds",
+  "note": ""
+ },
+ {
+  "w": "petir",
+  "zh": "雷；闪电",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Ada petir dan hujan deras.",
+  "exz": "有雷电和大雨。",
+  "img": "lightning",
+  "note": ""
+ },
+ {
+  "w": "matahari",
+  "zh": "太阳",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Matahari sudah terbenam.",
+  "exz": "太阳已经落山了。",
+  "img": "sun",
+  "note": ""
+ },
+ {
+  "w": "bintang",
+  "zh": "星星",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Malam ini banyak bintang.",
+  "exz": "今晚星星很多。",
+  "img": "stars night",
+  "note": ""
+ },
+ {
+  "w": "langit",
+  "zh": "天空",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Langit hari ini biru sekali.",
+  "exz": "今天的天空很蓝。",
+  "img": "blue sky",
+  "note": ""
+ },
+ {
+  "w": "bumi",
+  "zh": "地球；大地",
+  "pos": "n",
+  "unit": 5,
+  "ex": "Bumi tempat kita tinggal.",
+  "exz": "地球是我们居住的地方。",
+  "img": "earth",
+  "note": ""
+ }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "w": "ayah",
+  "zh": "父亲；爸爸",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Ayah saya bekerja di bank.",
+  "exz": "我爸爸在银行工作。",
+  "img": "father",
+  "note": ""
+ },
+ {
+  "w": "ibu",
+  "zh": "母亲；妈妈",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Ibu memasak di dapur.",
+  "exz": "妈妈在厨房做饭。",
+  "img": "mother",
+  "note": ""
+ },
+ {
+  "w": "kakak",
+  "zh": "哥哥；姐姐",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Kakak saya kuliah di Bandung.",
+  "exz": "我哥哥在万隆读大学。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "adik",
+  "zh": "弟弟；妹妹",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Adik saya masih sekolah.",
+  "exz": "我弟弟还在上学。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kakek",
+  "zh": "祖父；爷爷",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Kakek suka berkebun.",
+  "exz": "爷爷喜欢种菜。",
+  "img": "grandfather",
+  "note": ""
+ },
+ {
+  "w": "nenek",
+  "zh": "祖母；奶奶",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Nenek tinggal di desa.",
+  "exz": "奶奶住在村里。",
+  "img": "grandmother",
+  "note": ""
+ },
+ {
+  "w": "paman",
+  "zh": "叔叔；舅舅",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Paman saya punya toko.",
+  "exz": "我叔叔有一家店。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bibi",
+  "zh": "阿姨；姑姑",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Bibi datang dari Surabaya.",
+  "exz": "姑姑从泗水来。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "anak",
+  "zh": "孩子",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Anak itu bermain di halaman.",
+  "exz": "那孩子在院子里玩。",
+  "img": "child playing",
+  "note": ""
+ },
+ {
+  "w": "anak laki-laki",
+  "zh": "男孩",
+  "pos": "phr",
+  "unit": 6,
+  "ex": "Anak laki-laki itu tinggi.",
+  "exz": "那个男孩很高。",
+  "img": "boy",
+  "note": ""
+ },
+ {
+  "w": "anak perempuan",
+  "zh": "女孩",
+  "pos": "phr",
+  "unit": 6,
+  "ex": "Anak perempuan itu pandai menyanyi.",
+  "exz": "那个女孩很会唱歌。",
+  "img": "girl",
+  "note": ""
+ },
+ {
+  "w": "laki-laki",
+  "zh": "男性；男的",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Dia laki-laki yang kuat.",
+  "exz": "他是个强壮的男人。",
+  "img": "man",
+  "note": ""
+ },
+ {
+  "w": "perempuan",
+  "zh": "女性；女的",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Perempuan itu memakai hijab.",
+  "exz": "那位女士戴着头巾。",
+  "img": "woman",
+  "note": ""
+ },
+ {
+  "w": "pria",
+  "zh": "男人",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Pria itu naik sepeda.",
+  "exz": "那个男人骑自行车。",
+  "img": "man portrait",
+  "note": ""
+ },
+ {
+  "w": "wanita",
+  "zh": "女人",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Wanita itu bekerja di kantor.",
+  "exz": "那位女士在办公室工作。",
+  "img": "woman portrait",
+  "note": ""
+ },
+ {
+  "w": "orang tua",
+  "zh": "父母",
+  "pos": "phr",
+  "unit": 6,
+  "ex": "Orang tua saya tinggal di Beijing.",
+  "exz": "我父母住在北京。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "keluarga",
+  "zh": "家庭；家人",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Keluarga kami besar.",
+  "exz": "我们家人很多。",
+  "img": "family",
+  "note": ""
+ },
+ {
+  "w": "istri",
+  "zh": "妻子",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Istri saya guru bahasa Inggris.",
+  "exz": "我妻子是英语老师。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "suami",
+  "zh": "丈夫",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Suami saya bekerja di luar kota.",
+  "exz": "我丈夫在外地工作。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pacar",
+  "zh": "恋人；对象",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Dia sudah punya pacar.",
+  "exz": "他已经有对象了。",
+  "img": null,
+  "note": "口语"
+ },
+ {
+  "w": "bayi",
+  "zh": "婴儿",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Bayi itu sedang tidur.",
+  "exz": "婴儿正在睡觉。",
+  "img": "baby",
+  "note": ""
+ },
+ {
+  "w": "umur",
+  "zh": "年龄",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Berapa umur dia?",
+  "exz": "他多大年纪？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "muda",
+  "zh": "年轻",
+  "pos": "adj",
+  "unit": 6,
+  "ex": "Dia masih muda.",
+  "exz": "他还年轻。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tua",
+  "zh": "年老；旧",
+  "pos": "adj",
+  "unit": 6,
+  "ex": "Mobil itu sudah tua.",
+  "exz": "那辆车已经很旧了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lahir",
+  "zh": "出生",
+  "pos": "v",
+  "unit": 6,
+  "ex": "Saya lahir di Jakarta.",
+  "exz": "我出生在雅加达。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "meninggal",
+  "zh": "去世",
+  "pos": "v",
+  "unit": 6,
+  "ex": "Kakeknya meninggal tahun lalu.",
+  "exz": "他爷爷去年去世了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "hidup",
+  "zh": "生活；活着",
+  "pos": "v",
+  "unit": 6,
+  "ex": "Dia hidup sederhana.",
+  "exz": "他生活简朴。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "mati",
+  "zh": "死；熄灭",
+  "pos": "v",
+  "unit": 6,
+  "ex": "Lampu itu mati.",
+  "exz": "那盏灯灭了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "menikah",
+  "zh": "结婚",
+  "pos": "v",
+  "unit": 6,
+  "ex": "Mereka menikah bulan lalu.",
+  "exz": "他们上个月结婚了。",
+  "img": "wedding",
+  "note": ""
+ },
+ {
+  "w": "tetangga",
+  "zh": "邻居",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Tetangga kami ramah.",
+  "exz": "我们的邻居很友好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tamu",
+  "zh": "客人",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Ada tamu di rumah.",
+  "exz": "家里有客人。",
+  "img": "guest",
+  "note": ""
+ },
+ {
+  "w": "orang asing",
+  "zh": "外国人",
+  "pos": "phr",
+  "unit": 6,
+  "ex": "Dia orang asing yang belajar bahasa Indonesia.",
+  "exz": "他是学印尼语的外国人。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "penduduk",
+  "zh": "居民；人口",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Penduduk kota ini banyak.",
+  "exz": "这座城市居民很多。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "negara",
+  "zh": "国家",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Indonesia negara yang besar.",
+  "exz": "印尼是个大国。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bahasa",
+  "zh": "语言",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Bahasa Indonesia tidak sulit.",
+  "exz": "印尼语不难。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "agama",
+  "zh": "宗教",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Agama mereka berbeda.",
+  "exz": "他们的宗教不同。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "budaya",
+  "zh": "文化",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Saya suka budaya Indonesia.",
+  "exz": "我喜欢印尼文化。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "guru",
+  "zh": "老师",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Guru kami sangat sabar.",
+  "exz": "我们的老师很有耐心。",
+  "img": "teacher",
+  "note": ""
+ },
+ {
+  "w": "murid",
+  "zh": "学生（中小学）",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Murid-murid sudah masuk kelas.",
+  "exz": "学生们已经进教室了。",
+  "img": "students classroom",
+  "note": ""
+ },
+ {
+  "w": "mahasiswa",
+  "zh": "大学生",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Dia mahasiswa baru.",
+  "exz": "他是大一新生。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "orang Indonesia",
+  "zh": "印尼人",
+  "pos": "phr",
+  "unit": 6,
+  "ex": "Orang Indonesia ramah-ramah.",
+  "exz": "印尼人很友好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "orang Cina",
+  "zh": "华人；中国人",
+  "pos": "phr",
+  "unit": 6,
+  "ex": "Orang Cina banyak tinggal di Jakarta.",
+  "exz": "很多华人住在雅加达。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "suku",
+  "zh": "部族；族群",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Indonesia punya banyak suku.",
+  "exz": "印尼有很多部族。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "desa",
+  "zh": "村庄",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Desa itu tenang sekali.",
+  "exz": "那个村子非常安静。",
+  "img": "village",
+  "note": ""
+ },
+ {
+  "w": "kota",
+  "zh": "城市",
+  "pos": "n",
+  "unit": 6,
+  "ex": "Jakarta kota yang ramai.",
+  "exz": "雅加达是个热闹的城市。",
+  "img": "city skyline",
+  "note": ""
+ }
+]

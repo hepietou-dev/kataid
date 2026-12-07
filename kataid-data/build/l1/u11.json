@@ -1,0 +1,452 @@
+[
+ {
+  "w": "dan",
+  "zh": "和；与",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Saya suka teh dan kopi.",
+  "exz": "我喜欢茶和咖啡。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "atau",
+  "zh": "或者",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Teh atau kopi?",
+  "exz": "茶还是咖啡？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tapi",
+  "zh": "但是（口语）",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Saya lapar tapi tidak ada makanan.",
+  "exz": "我饿了，但没有吃的。",
+  "img": null,
+  "note": "口语"
+ },
+ {
+  "w": "tetapi",
+  "zh": "但是",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Dia kecil tetapi kuat.",
+  "exz": "他个子小，但很强壮。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "karena",
+  "zh": "因为",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Saya tidak datang karena hujan.",
+  "exz": "因为下雨，我没来。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jika",
+  "zh": "如果；假如",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Jika ada waktu, saya akan datang.",
+  "exz": "如果有时间，我会来。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kalau",
+  "zh": "如果；要是（口语）",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Kalau kamu mau, kita pergi sekarang.",
+  "exz": "你要是愿意，我们现在就走。",
+  "img": null,
+  "note": "口语"
+ },
+ {
+  "w": "bahwa",
+  "zh": "（引导从句）",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Saya tahu bahwa dia jujur.",
+  "exz": "我知道他是诚实的。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "untuk",
+  "zh": "为了；给；用于",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Ini untuk kamu.",
+  "exz": "这是给你的。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "dengan",
+  "zh": "用；和…一起；带有",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Saya makan dengan sumpit.",
+  "exz": "我用筷子吃饭。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tanpa",
+  "zh": "没有；不用",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Kopi tanpa gula, ya.",
+  "exz": "咖啡不加糖。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pada",
+  "zh": "在（时间、场合）",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Pada hari Senin saya sibuk.",
+  "exz": "星期一我很忙。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "oleh",
+  "zh": "被；由",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Buku ini ditulis oleh dia.",
+  "exz": "这本书是他写的。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sebagai",
+  "zh": "作为",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Dia bekerja sebagai guru.",
+  "exz": "他当老师。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tentang",
+  "zh": "关于",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Kita bicara tentang pekerjaan.",
+  "exz": "我们聊聊工作。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "terhadap",
+  "zh": "对；对于",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Dia ramah terhadap semua orang.",
+  "exz": "他对所有人都很友好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "antara",
+  "zh": "在…之间",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Antara rumah dan sekolah ada pasar.",
+  "exz": "家和学校之间有个市场。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sejak",
+  "zh": "自从",
+  "pos": "prep",
+  "unit": 11,
+  "ex": "Sejak tahun lalu saya belajar Indonesia.",
+  "exz": "从去年起我学印尼语。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sebelum",
+  "zh": "在…之前",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Cuci tangan sebelum makan.",
+  "exz": "吃饭前要洗手。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sesudah",
+  "zh": "在…之后",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Sesudah makan, kami minum teh.",
+  "exz": "吃完饭后，我们喝茶。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "setelah",
+  "zh": "在…之后",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Setelah bekerja, dia pulang.",
+  "exz": "下班后，他回家。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selama",
+  "zh": "在…期间；持续",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Selama dua tahun saya di Jakarta.",
+  "exz": "我在雅加达待了两年。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ketika",
+  "zh": "当…的时候",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Ketika saya datang, dia sudah pergi.",
+  "exz": "我来的时候，他已经走了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "saat",
+  "zh": "时刻；当…时",
+  "pos": "n",
+  "unit": 11,
+  "ex": "Saat itu saya belum tahu.",
+  "exz": "那时我还不知道。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sementara",
+  "zh": "暂时；同时",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Tunggu sementara saya menyiapkan makanan.",
+  "exz": "稍等，我准备一下食物。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "juga",
+  "zh": "也",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Saya juga mau ikut.",
+  "exz": "我也想参加。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "hanya",
+  "zh": "只；仅仅",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Saya hanya minum air putih.",
+  "exz": "我只喝白开水。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "saja",
+  "zh": "只是；仅仅（加强语气）",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Saya lihat-lihat saja.",
+  "exz": "我只是随便看看。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "masih",
+  "zh": "还；仍然",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Dia masih tidur.",
+  "exz": "他还在睡觉。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "telah",
+  "zh": "已经（书面）",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Dia telah selesai bekerja.",
+  "exz": "他已经完成工作了。",
+  "img": null,
+  "note": "书面语"
+ },
+ {
+  "w": "pun",
+  "zh": "也；即使",
+  "pos": "part",
+  "unit": 11,
+  "ex": "Saya pun tidak tahu.",
+  "exz": "我也不知道。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "yang",
+  "zh": "（关系代词）…的",
+  "pos": "pron",
+  "unit": 11,
+  "ex": "Buku yang saya beli baru.",
+  "exz": "我买的那本书是新的。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "adalah",
+  "zh": "是（系动词）",
+  "pos": "v",
+  "unit": 11,
+  "ex": "Dia adalah guru saya.",
+  "exz": "他是我的老师。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cara",
+  "zh": "方法；方式",
+  "pos": "n",
+  "unit": 11,
+  "ex": "Cara ini lebih mudah.",
+  "exz": "这个方法更容易。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "hal",
+  "zh": "事情；事项",
+  "pos": "n",
+  "unit": 11,
+  "ex": "Ada hal yang ingin saya tanyakan.",
+  "exz": "我有件事想问。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "benda",
+  "zh": "东西；物体",
+  "pos": "n",
+  "unit": 11,
+  "ex": "Benda itu apa?",
+  "exz": "那个东西是什么？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sesuatu",
+  "zh": "某事；某物",
+  "pos": "pron",
+  "unit": 11,
+  "ex": "Saya perlu membeli sesuatu.",
+  "exz": "我需要买点东西。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "agar",
+  "zh": "以便；为了",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Belajarlah agar pintar.",
+  "exz": "好好学习，才能变聪明。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "supaya",
+  "zh": "以便；使得",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Bicaralah pelan supaya dia mengerti.",
+  "exz": "说慢点，好让他听懂。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "meskipun",
+  "zh": "虽然；尽管",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Meskipun hujan, dia tetap datang.",
+  "exz": "虽然下雨，他还是来了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sebab",
+  "zh": "原因；因为",
+  "pos": "n",
+  "unit": 11,
+  "ex": "Apa sebab dia tidak datang?",
+  "exz": "他为什么不来？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "maka",
+  "zh": "那么；于是",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Hujan deras, maka kami pulang.",
+  "exz": "雨下得很大，于是我们回家了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bahkan",
+  "zh": "甚至",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Dia bahkan tidak tahu nama saya.",
+  "exz": "他甚至不知道我的名字。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lagi",
+  "zh": "再；又；正在",
+  "pos": "adv",
+  "unit": 11,
+  "ex": "Ulangi sekali lagi.",
+  "exz": "再重复一遍。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sehingga",
+  "zh": "以至于；因此",
+  "pos": "conj",
+  "unit": 11,
+  "ex": "Dia belajar keras sehingga lulus.",
+  "exz": "他努力学习，所以通过了。",
+  "img": null,
+  "note": ""
+ }
+]

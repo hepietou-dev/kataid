@@ -1,0 +1,552 @@
+[
+ {
+  "w": "bagus",
+  "zh": "好；漂亮；棒",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Buku itu bagus sekali.",
+  "exz": "那本书非常好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jelek",
+  "zh": "差；难看",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Cuaca hari ini jelek.",
+  "exz": "今天天气很差。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "besar",
+  "zh": "大",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Rumah itu besar.",
+  "exz": "那房子很大。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kecil",
+  "zh": "小",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kamar ini kecil.",
+  "exz": "这个房间很小。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "baru",
+  "zh": "新；刚刚",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Saya punya ponsel baru.",
+  "exz": "我有一部新手机。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cepat",
+  "zh": "快",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kereta ini cepat.",
+  "exz": "这趟火车很快。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lambat",
+  "zh": "慢",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bus ini lambat.",
+  "exz": "这趟公交很慢。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tinggi",
+  "zh": "高",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Gedung itu tinggi.",
+  "exz": "那栋楼很高。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "rendah",
+  "zh": "低；矮",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Meja itu rendah.",
+  "exz": "那张桌子很矮。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "panjang",
+  "zh": "长",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Jalan ini panjang.",
+  "exz": "这条路很长。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pendek",
+  "zh": "短；矮",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Rambutnya pendek.",
+  "exz": "他头发很短。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "berat",
+  "zh": "重",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Tas ini berat.",
+  "exz": "这个包很重。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ringan",
+  "zh": "轻",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Koper itu ringan.",
+  "exz": "那个箱子很轻。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kuat",
+  "zh": "强；结实",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Dia orang yang kuat.",
+  "exz": "他是个强壮的人。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lemah",
+  "zh": "弱；虚弱",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Badannya lemah.",
+  "exz": "他身体很虚弱。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cantik",
+  "zh": "漂亮（女性）",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bunga itu cantik.",
+  "exz": "那花很漂亮。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tampan",
+  "zh": "英俊",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Pria itu tampan.",
+  "exz": "那个男人很英俊。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pintar",
+  "zh": "聪明；擅长",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Dia pintar bahasa Inggris.",
+  "exz": "他英语很好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bodoh",
+  "zh": "笨；愚蠢",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Itu ide yang bodoh.",
+  "exz": "那是个愚蠢的主意。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "rajin",
+  "zh": "勤奋；勤快",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Murid itu rajin.",
+  "exz": "那个学生很勤奋。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "malas",
+  "zh": "懒",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Dia malas belajar.",
+  "exz": "他懒得学习。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "gembira",
+  "zh": "高兴；愉快",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Saya gembira hari ini.",
+  "exz": "我今天很高兴。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sedih",
+  "zh": "难过；悲伤",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Dia sedih mendengar kabar itu.",
+  "exz": "他听到那个消息很难过。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "marah",
+  "zh": "生气",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Ibu marah kepada saya.",
+  "exz": "妈妈生我的气。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "takut",
+  "zh": "害怕",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Saya takut anjing.",
+  "exz": "我怕狗。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lelah",
+  "zh": "累；疲劳",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Saya lelah setelah kerja.",
+  "exz": "下班后我很累。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sakit",
+  "zh": "病；疼",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kepala saya sakit.",
+  "exz": "我头疼。",
+  "img": "sick person bed",
+  "note": ""
+ },
+ {
+  "w": "sehat",
+  "zh": "健康",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Dia selalu sehat.",
+  "exz": "他一直很健康。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "mudah",
+  "zh": "容易；简单",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Soal ini mudah.",
+  "exz": "这道题很简单。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sulit",
+  "zh": "难；困难",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bahasa Indonesia tidak sulit.",
+  "exz": "印尼语不难。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sama",
+  "zh": "相同；一样",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Buku kita sama.",
+  "exz": "我们的书一样。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "berbeda",
+  "zh": "不同",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Pendapat kami berbeda.",
+  "exz": "我们的看法不同。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "penting",
+  "zh": "重要",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Ini hal yang penting.",
+  "exz": "这是重要的事。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kotor",
+  "zh": "脏",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bajunya kotor.",
+  "exz": "他的衣服脏了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bersih",
+  "zh": "干净；整洁",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kamar ini bersih.",
+  "exz": "这个房间很干净。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "indah",
+  "zh": "美丽；优美",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Pantai itu indah.",
+  "exz": "那片海滩很美。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lucu",
+  "zh": "可爱；好笑",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kucing itu lucu.",
+  "exz": "那只猫很可爱。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tenang",
+  "zh": "安静；平静",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Desa ini tenang.",
+  "exz": "这个村子很安静。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sibuk",
+  "zh": "忙",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Saya sibuk minggu ini.",
+  "exz": "我这周很忙。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kosong",
+  "zh": "空",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kursi itu kosong.",
+  "exz": "那个座位是空的。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "penuh",
+  "zh": "满",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bus itu penuh.",
+  "exz": "那辆公交满了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "terang",
+  "zh": "亮；明亮",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Ruangan ini terang.",
+  "exz": "这个房间很亮。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "gelap",
+  "zh": "暗；黑",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Di sini gelap sekali.",
+  "exz": "这里非常暗。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "keras",
+  "zh": "硬；响；严格",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Musiknya terlalu keras.",
+  "exz": "音乐太响了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "warna",
+  "zh": "颜色",
+  "pos": "n",
+  "unit": 10,
+  "ex": "Apa warna favoritmu?",
+  "exz": "你最喜欢什么颜色？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "merah",
+  "zh": "红色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Dia pakai baju merah.",
+  "exz": "他穿红衣服。",
+  "img": "red color",
+  "note": ""
+ },
+ {
+  "w": "putih",
+  "zh": "白色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bunga ini putih.",
+  "exz": "这朵花是白的。",
+  "img": "white color",
+  "note": ""
+ },
+ {
+  "w": "hitam",
+  "zh": "黑色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Kucing saya hitam.",
+  "exz": "我的猫是黑色的。",
+  "img": "black color",
+  "note": ""
+ },
+ {
+  "w": "biru",
+  "zh": "蓝色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Langitnya biru.",
+  "exz": "天空是蓝色的。",
+  "img": "blue color",
+  "note": ""
+ },
+ {
+  "w": "hijau",
+  "zh": "绿色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Daunnya hijau.",
+  "exz": "叶子是绿色的。",
+  "img": "green color",
+  "note": ""
+ },
+ {
+  "w": "kuning",
+  "zh": "黄色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Pisang ini kuning.",
+  "exz": "这根香蕉是黄色的。",
+  "img": "yellow color",
+  "note": ""
+ },
+ {
+  "w": "cokelat",
+  "zh": "棕色；巧克力",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Rambutnya cokelat.",
+  "exz": "他的头发是棕色的。",
+  "img": "brown color",
+  "note": ""
+ },
+ {
+  "w": "abu-abu",
+  "zh": "灰色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Langitnya abu-abu.",
+  "exz": "天空是灰色的。",
+  "img": "grey color",
+  "note": ""
+ },
+ {
+  "w": "ungu",
+  "zh": "紫色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Bunga itu ungu.",
+  "exz": "那朵花是紫色的。",
+  "img": "purple color",
+  "note": ""
+ },
+ {
+  "w": "oranye",
+  "zh": "橙色",
+  "pos": "adj",
+  "unit": 10,
+  "ex": "Jeruk ini oranye.",
+  "exz": "这个橙子是橙色的。",
+  "img": "orange color",
+  "note": ""
+ }
+]

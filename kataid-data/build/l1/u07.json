@@ -1,0 +1,562 @@
+[
+ {
+  "w": "makan",
+  "zh": "吃",
+  "pos": "v",
+  "unit": 7,
+  "ex": "Saya makan nasi goreng.",
+  "exz": "我吃炒饭。",
+  "img": "eating food",
+  "note": ""
+ },
+ {
+  "w": "minum",
+  "zh": "喝",
+  "pos": "v",
+  "unit": 7,
+  "ex": "Dia minum air putih.",
+  "exz": "他喝白开水。",
+  "img": "drinking water",
+  "note": ""
+ },
+ {
+  "w": "nasi",
+  "zh": "米饭",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Nasi ini masih hangat.",
+  "exz": "这米饭还是热的。",
+  "img": "rice bowl",
+  "note": ""
+ },
+ {
+  "w": "air",
+  "zh": "水",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya minta air putih.",
+  "exz": "我要白开水。",
+  "img": "glass of water",
+  "note": ""
+ },
+ {
+  "w": "teh",
+  "zh": "茶",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya minta teh manis hangat.",
+  "exz": "我要一杯热甜茶。",
+  "img": "tea cup",
+  "note": "汉语借词（闽南语「茶」）"
+ },
+ {
+  "w": "kopi",
+  "zh": "咖啡",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Kopi Indonesia enak sekali.",
+  "exz": "印尼咖啡非常好喝。",
+  "img": "coffee cup",
+  "note": ""
+ },
+ {
+  "w": "susu",
+  "zh": "牛奶",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Anak itu minum susu setiap pagi.",
+  "exz": "那孩子每天早上喝牛奶。",
+  "img": "milk glass",
+  "note": ""
+ },
+ {
+  "w": "roti",
+  "zh": "面包",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya sarapan roti dan telur.",
+  "exz": "我早餐吃面包和鸡蛋。",
+  "img": "bread",
+  "note": ""
+ },
+ {
+  "w": "telur",
+  "zh": "鸡蛋",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Ibu membeli sepuluh telur.",
+  "exz": "妈妈买了十个鸡蛋。",
+  "img": "eggs",
+  "note": ""
+ },
+ {
+  "w": "ayam",
+  "zh": "鸡；鸡肉",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Ayam goreng ini renyah.",
+  "exz": "这炸鸡很酥脆。",
+  "img": "chicken",
+  "note": ""
+ },
+ {
+  "w": "ikan",
+  "zh": "鱼",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Ikan bakar ini enak.",
+  "exz": "这烤鱼很好吃。",
+  "img": "fish",
+  "note": ""
+ },
+ {
+  "w": "daging",
+  "zh": "肉",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Dia tidak makan daging.",
+  "exz": "他不吃肉。",
+  "img": "meat",
+  "note": ""
+ },
+ {
+  "w": "sapi",
+  "zh": "牛；牛肉",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Daging sapi mahal sekarang.",
+  "exz": "现在牛肉很贵。",
+  "img": "cow",
+  "note": ""
+ },
+ {
+  "w": "babi",
+  "zh": "猪；猪肉",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Dia tidak makan babi.",
+  "exz": "他不吃猪肉。",
+  "img": "pig",
+  "note": ""
+ },
+ {
+  "w": "sayur",
+  "zh": "蔬菜",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Ibu membeli sayur di pasar.",
+  "exz": "妈妈在市场买菜。",
+  "img": "vegetables",
+  "note": ""
+ },
+ {
+  "w": "buah",
+  "zh": "水果",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Buah ini manis sekali.",
+  "exz": "这水果非常甜。",
+  "img": "fruits",
+  "note": ""
+ },
+ {
+  "w": "apel",
+  "zh": "苹果",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya makan apel merah.",
+  "exz": "我吃红苹果。",
+  "img": "apple",
+  "note": ""
+ },
+ {
+  "w": "pisang",
+  "zh": "香蕉",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Pisang goreng enak.",
+  "exz": "炸香蕉很好吃。",
+  "img": "banana",
+  "note": ""
+ },
+ {
+  "w": "jeruk",
+  "zh": "橙子；橘子",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Jeruk ini asam.",
+  "exz": "这橙子很酸。",
+  "img": "orange fruit",
+  "note": ""
+ },
+ {
+  "w": "mangga",
+  "zh": "芒果",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Mangga ini manis dan harum.",
+  "exz": "这芒果又甜又香。",
+  "img": "mango",
+  "note": ""
+ },
+ {
+  "w": "semangka",
+  "zh": "西瓜",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Semangka dingin enak dimakan siang hari.",
+  "exz": "冰西瓜适合中午吃。",
+  "img": "watermelon",
+  "note": ""
+ },
+ {
+  "w": "kue",
+  "zh": "糕点；点心",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Kue ini buatan nenek.",
+  "exz": "这点心是奶奶做的。",
+  "img": "cake pastry",
+  "note": "一般认为源自闽南语「糕」"
+ },
+ {
+  "w": "mi",
+  "zh": "面；面条",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya makan mi goreng.",
+  "exz": "我吃炒面。",
+  "img": "noodles",
+  "note": "汉语借词（闽南语「面」）"
+ },
+ {
+  "w": "bakso",
+  "zh": "肉丸；肉丸汤",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Bakso di sini terkenal.",
+  "exz": "这里的肉丸很有名。",
+  "img": "meatball soup",
+  "note": "汉语借词（闽南语「肉酥」）"
+ },
+ {
+  "w": "sate",
+  "zh": "沙爹；烤串",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Sate ayam enak dimakan hangat.",
+  "exz": "鸡肉沙爹趁热吃好吃。",
+  "img": "satay skewers",
+  "note": ""
+ },
+ {
+  "w": "nasi goreng",
+  "zh": "炒饭",
+  "pos": "phr",
+  "unit": 7,
+  "ex": "Nasi goreng Indonesia pakai kecap manis.",
+  "exz": "印尼炒饭要用甜酱油。",
+  "img": "fried rice",
+  "note": ""
+ },
+ {
+  "w": "gado-gado",
+  "zh": "什锦蔬菜沙拉（花生酱）",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Gado-gado enak dan sehat.",
+  "exz": "什锦蔬菜沙拉好吃又健康。",
+  "img": "gado gado salad",
+  "note": ""
+ },
+ {
+  "w": "rendang",
+  "zh": "仁当（香料炖牛肉）",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Rendang dari Padang sangat enak.",
+  "exz": "巴东仁当非常好吃。",
+  "img": "rendang beef",
+  "note": ""
+ },
+ {
+  "w": "sambal",
+  "zh": "辣椒酱",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Sambal ini pedas sekali.",
+  "exz": "这个辣椒酱很辣。",
+  "img": "chili sauce",
+  "note": ""
+ },
+ {
+  "w": "kecap",
+  "zh": "酱油",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Tambahkan sedikit kecap manis.",
+  "exz": "加一点甜酱油。",
+  "img": "soy sauce",
+  "note": "汉语借词（闽南语「鮭汁」）"
+ },
+ {
+  "w": "garam",
+  "zh": "盐",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Jangan terlalu banyak garam.",
+  "exz": "别放太多盐。",
+  "img": "salt",
+  "note": ""
+ },
+ {
+  "w": "gula",
+  "zh": "糖",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya tidak suka gula.",
+  "exz": "我不喜欢糖。",
+  "img": "sugar",
+  "note": ""
+ },
+ {
+  "w": "merica",
+  "zh": "胡椒",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Sup ini perlu merica.",
+  "exz": "这汤需要加点胡椒。",
+  "img": "black pepper",
+  "note": ""
+ },
+ {
+  "w": "pedas",
+  "zh": "辣",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Makanan ini terlalu pedas.",
+  "exz": "这菜太辣了。",
+  "img": "chili pepper",
+  "note": ""
+ },
+ {
+  "w": "manis",
+  "zh": "甜",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Teh ini manis sekali.",
+  "exz": "这茶非常甜。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "asam",
+  "zh": "酸",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Jeruk ini terlalu asam.",
+  "exz": "这橙子太酸了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pahit",
+  "zh": "苦",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Kopi ini pahit.",
+  "exz": "这咖啡很苦。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "asin",
+  "zh": "咸",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Supnya asin.",
+  "exz": "汤很咸。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "hangat",
+  "zh": "温热；温暖",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Air hangat baik untuk tubuh.",
+  "exz": "温水对身体好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lapar",
+  "zh": "饿",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Saya lapar sekarang.",
+  "exz": "我现在饿了。",
+  "img": "hungry person",
+  "note": ""
+ },
+ {
+  "w": "haus",
+  "zh": "渴",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Dia haus setelah olahraga.",
+  "exz": "他运动后很渴。",
+  "img": "thirsty drink",
+  "note": ""
+ },
+ {
+  "w": "kenyang",
+  "zh": "饱",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Saya sudah kenyang.",
+  "exz": "我已经饱了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "enak",
+  "zh": "好吃；舒服",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Makanan ini enak sekali.",
+  "exz": "这菜非常好吃。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sarapan",
+  "zh": "早餐；吃早餐",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya sarapan jam tujuh.",
+  "exz": "我七点吃早餐。",
+  "img": "breakfast",
+  "note": ""
+ },
+ {
+  "w": "makan siang",
+  "zh": "午饭；吃午饭",
+  "pos": "phr",
+  "unit": 7,
+  "ex": "Makan siang di kantin, yuk.",
+  "exz": "我们去食堂吃午饭吧。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "makan malam",
+  "zh": "晚饭；吃晚饭",
+  "pos": "phr",
+  "unit": 7,
+  "ex": "Makan malam bersama keluarga.",
+  "exz": "和家人一起吃晚饭。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pesan",
+  "zh": "点（餐）；预订；消息",
+  "pos": "v",
+  "unit": 7,
+  "ex": "Saya pesan nasi goreng satu.",
+  "exz": "我点一份炒饭。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bayar",
+  "zh": "付款",
+  "pos": "v",
+  "unit": 7,
+  "ex": "Saya bayar dengan uang tunai.",
+  "exz": "我付现金。",
+  "img": "paying cash",
+  "note": ""
+ },
+ {
+  "w": "harga",
+  "zh": "价格",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Harga buku ini terlalu mahal.",
+  "exz": "这本书太贵了。",
+  "img": "price tag",
+  "note": ""
+ },
+ {
+  "w": "murah",
+  "zh": "便宜",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Buah di pasar ini murah.",
+  "exz": "这市场的水果很便宜。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "mahal",
+  "zh": "贵",
+  "pos": "adj",
+  "unit": 7,
+  "ex": "Hotel itu mahal.",
+  "exz": "那家酒店很贵。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "uang",
+  "zh": "钱",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Saya tidak bawa uang.",
+  "exz": "我没带钱。",
+  "img": "money",
+  "note": ""
+ },
+ {
+  "w": "rupiah",
+  "zh": "印尼盾",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Harganya dua puluh ribu rupiah.",
+  "exz": "价格是两万盾。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kasir",
+  "zh": "收银员；收银台",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Bayar di kasir, ya.",
+  "exz": "请到收银台付款。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "piring",
+  "zh": "盘子",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Piring ini kosong.",
+  "exz": "这个盘子是空的。",
+  "img": "plate",
+  "note": ""
+ },
+ {
+  "w": "gelas",
+  "zh": "杯子",
+  "pos": "n",
+  "unit": 7,
+  "ex": "Gelas ini berisi air.",
+  "exz": "这杯子里有水。",
+  "img": "glass",
+  "note": ""
+ }
+]

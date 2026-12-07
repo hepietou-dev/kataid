@@ -1,0 +1,282 @@
+[
+ {
+  "w": "satu",
+  "zh": "一",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Saya punya satu anak.",
+  "exz": "我有一个孩子。",
+  "img": "number one",
+  "note": ""
+ },
+ {
+  "w": "dua",
+  "zh": "二",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Ada dua buku di meja.",
+  "exz": "桌上有两本书。",
+  "img": "number two",
+  "note": ""
+ },
+ {
+  "w": "tiga",
+  "zh": "三",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Ada tiga buku di atas meja.",
+  "exz": "桌上有三本书。",
+  "img": "number three",
+  "note": ""
+ },
+ {
+  "w": "empat",
+  "zh": "四",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Kelas itu ada empat puluh siswa.",
+  "exz": "那个班有四十名学生。",
+  "img": "number four",
+  "note": ""
+ },
+ {
+  "w": "lima",
+  "zh": "五",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Saya minum lima gelas air.",
+  "exz": "我喝了五杯水。",
+  "img": "number five",
+  "note": ""
+ },
+ {
+  "w": "enam",
+  "zh": "六",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Toko buka jam enam.",
+  "exz": "商店六点开门。",
+  "img": "number six",
+  "note": ""
+ },
+ {
+  "w": "tujuh",
+  "zh": "七",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Saya bangun jam tujuh.",
+  "exz": "我七点起床。",
+  "img": "number seven",
+  "note": ""
+ },
+ {
+  "w": "delapan",
+  "zh": "八",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Kantor tutup jam delapan malam.",
+  "exz": "办公室晚上八点关门。",
+  "img": "number eight",
+  "note": ""
+ },
+ {
+  "w": "sembilan",
+  "zh": "九",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Dia anak nomor sembilan.",
+  "exz": "他是第九个孩子。",
+  "img": "number nine",
+  "note": ""
+ },
+ {
+  "w": "sepuluh",
+  "zh": "十",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Saya membaca sepuluh halaman.",
+  "exz": "我读了十页。",
+  "img": "number ten",
+  "note": ""
+ },
+ {
+  "w": "sebelas",
+  "zh": "十一",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Bus berangkat jam sebelas.",
+  "exz": "大巴十一点发车。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "dua belas",
+  "zh": "十二",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Sekarang jam dua belas siang.",
+  "exz": "现在是中午十二点。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "dua puluh",
+  "zh": "二十",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Umurnya dua puluh tahun.",
+  "exz": "他二十岁。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "seratus",
+  "zh": "一百",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Harga tas itu seratus ribu.",
+  "exz": "那个包十万盾。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "seribu",
+  "zh": "一千",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Saya punya seribu rupiah.",
+  "exz": "我有一千盾。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "juta",
+  "zh": "百万",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Gajinya dua juta rupiah.",
+  "exz": "他的工资是两百万盾。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pertama",
+  "zh": "第一",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Ini kali pertama saya ke sini.",
+  "exz": "这是我第一次来这里。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kedua",
+  "zh": "第二",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Rumah kedua dari kiri.",
+  "exz": "从左边数第二栋房子。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ketiga",
+  "zh": "第三",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Dia juara ketiga.",
+  "exz": "他得了第三名。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "setengah",
+  "zh": "半；一半",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Saya minum setengah gelas susu.",
+  "exz": "我喝了半杯牛奶。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "seperempat",
+  "zh": "四分之一；一刻钟",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Tunggu seperempat jam lagi.",
+  "exz": "再等一刻钟。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "nol",
+  "zh": "零",
+  "pos": "num",
+  "unit": 4,
+  "ex": "Nomor kamarnya nol dua.",
+  "exz": "他的房间号是零二。",
+  "img": "number zero",
+  "note": ""
+ },
+ {
+  "w": "angka",
+  "zh": "数字",
+  "pos": "n",
+  "unit": 4,
+  "ex": "Tulis angka ini di formulir.",
+  "exz": "把这个数字写在表格上。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "nomor",
+  "zh": "号码；编号",
+  "pos": "n",
+  "unit": 4,
+  "ex": "Berapa nomor teleponmu?",
+  "exz": "你的电话号码是多少？",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "hitung",
+  "zh": "数；计算",
+  "pos": "v",
+  "unit": 4,
+  "ex": "Ayo hitung jumlah uang ini.",
+  "exz": "来数一下这笔钱。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kali",
+  "zh": "次；倍",
+  "pos": "n",
+  "unit": 4,
+  "ex": "Saya ke sini dua kali.",
+  "exz": "我来过这里两次。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lebih",
+  "zh": "更多；更",
+  "pos": "adv",
+  "unit": 4,
+  "ex": "Yang ini lebih mahal.",
+  "exz": "这个更贵。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kurang",
+  "zh": "更少；减；缺",
+  "pos": "adv",
+  "unit": 4,
+  "ex": "Uang saya kurang.",
+  "exz": "我的钱不够。",
+  "img": null,
+  "note": ""
+ }
+]

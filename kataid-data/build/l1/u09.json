@@ -1,0 +1,612 @@
+[
+ {
+  "w": "pergi",
+  "zh": "去；离开",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya pergi ke sekolah.",
+  "exz": "我去学校。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "datang",
+  "zh": "来；到达",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia datang terlambat.",
+  "exz": "他来晚了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pulang",
+  "zh": "回家；返回",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya pulang jam enam.",
+  "exz": "我六点回家。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "masuk",
+  "zh": "进；进入",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Silakan masuk.",
+  "exz": "请进。",
+  "img": "door entrance",
+  "note": ""
+ },
+ {
+  "w": "keluar",
+  "zh": "出；出去",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia keluar dari ruangan.",
+  "exz": "他走出房间。",
+  "img": "exit door",
+  "note": ""
+ },
+ {
+  "w": "duduk",
+  "zh": "坐",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Silakan duduk di sini.",
+  "exz": "请坐这里。",
+  "img": "sitting person",
+  "note": ""
+ },
+ {
+  "w": "berdiri",
+  "zh": "站；站立",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia berdiri di depan pintu.",
+  "exz": "他站在门口。",
+  "img": "standing person",
+  "note": ""
+ },
+ {
+  "w": "tidur",
+  "zh": "睡觉",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya tidur jam sepuluh.",
+  "exz": "我十点睡觉。",
+  "img": "sleeping",
+  "note": ""
+ },
+ {
+  "w": "bangun",
+  "zh": "起床；醒来",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya bangun jam enam pagi.",
+  "exz": "我早上六点起床。",
+  "img": "waking up morning",
+  "note": ""
+ },
+ {
+  "w": "mandi",
+  "zh": "洗澡",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia mandi dua kali sehari.",
+  "exz": "他一天洗两次澡。",
+  "img": "shower",
+  "note": ""
+ },
+ {
+  "w": "bicara",
+  "zh": "说；谈话",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Kami bicara bahasa Indonesia.",
+  "exz": "我们说印尼语。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bilang",
+  "zh": "说（口语）",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia bilang dia sibuk.",
+  "exz": "他说他很忙。",
+  "img": null,
+  "note": "口语"
+ },
+ {
+  "w": "lihat",
+  "zh": "看",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya lihat film Indonesia.",
+  "exz": "我看印尼电影。",
+  "img": "looking eyes",
+  "note": ""
+ },
+ {
+  "w": "dengar",
+  "zh": "听",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya dengar musik.",
+  "exz": "我听音乐。",
+  "img": "listening ear",
+  "note": ""
+ },
+ {
+  "w": "baca",
+  "zh": "读；阅读",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia suka baca buku.",
+  "exz": "他喜欢读书。",
+  "img": "reading book",
+  "note": ""
+ },
+ {
+  "w": "tulis",
+  "zh": "写",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Tulis nama di sini.",
+  "exz": "把名字写在这里。",
+  "img": "writing",
+  "note": ""
+ },
+ {
+  "w": "beli",
+  "zh": "买",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya beli buah di pasar.",
+  "exz": "我在市场买水果。",
+  "img": "shopping payment",
+  "note": ""
+ },
+ {
+  "w": "jual",
+  "zh": "卖",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia jual nasi goreng.",
+  "exz": "他卖炒饭。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bawa",
+  "zh": "带；携带",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya bawa payung.",
+  "exz": "我带伞。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "ambil",
+  "zh": "拿；取",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Ambil buku itu, ya.",
+  "exz": "请把那本书拿来。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "beri",
+  "zh": "给",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Tolong beri saya air.",
+  "exz": "请给我水。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "minta",
+  "zh": "要；请求",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya minta bantuan.",
+  "exz": "我请求帮助。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cari",
+  "zh": "找；寻找",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya cari kunci saya.",
+  "exz": "我找我的钥匙。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "menemukan",
+  "zh": "找到；发现",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya menemukan buku itu.",
+  "exz": "我找到了那本书。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tunggu",
+  "zh": "等；等待",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Tunggu saya sebentar.",
+  "exz": "等我一下。",
+  "img": "waiting people queue",
+  "note": ""
+ },
+ {
+  "w": "mulai",
+  "zh": "开始",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Kelas mulai jam delapan.",
+  "exz": "八点开始上课。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "selesai",
+  "zh": "完成；结束",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya sudah selesai bekerja.",
+  "exz": "我已经下班了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "bantu",
+  "zh": "帮助",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Tolong bantu saya.",
+  "exz": "请帮帮我。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kerja",
+  "zh": "工作",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia kerja di bank.",
+  "exz": "他在银行工作。",
+  "img": "office work",
+  "note": ""
+ },
+ {
+  "w": "belajar",
+  "zh": "学习",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya belajar bahasa Indonesia.",
+  "exz": "我学印尼语。",
+  "img": "studying",
+  "note": ""
+ },
+ {
+  "w": "mengajar",
+  "zh": "教",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia mengajar di sekolah.",
+  "exz": "他在学校教书。",
+  "img": "teacher classroom",
+  "note": ""
+ },
+ {
+  "w": "main",
+  "zh": "玩",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Anak-anak main di halaman.",
+  "exz": "孩子们在院子里玩。",
+  "img": "children playing",
+  "note": "口语"
+ },
+ {
+  "w": "masak",
+  "zh": "做饭；烹饪",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Ibu masak sup ayam.",
+  "exz": "妈妈做鸡汤。",
+  "img": "cooking",
+  "note": ""
+ },
+ {
+  "w": "cuci",
+  "zh": "洗",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya cuci piring.",
+  "exz": "我洗碗。",
+  "img": "washing dishes",
+  "note": ""
+ },
+ {
+  "w": "buka",
+  "zh": "开；打开",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Buka jendela, ya.",
+  "exz": "请打开窗户。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tutup",
+  "zh": "关；关闭",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Jangan lupa tutup pintu.",
+  "exz": "别忘了关门。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pakai",
+  "zh": "用；穿；戴",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia pakai baju putih.",
+  "exz": "他穿白衣服。",
+  "img": "wearing clothes",
+  "note": ""
+ },
+ {
+  "w": "coba",
+  "zh": "试；尝试",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Coba makanan ini.",
+  "exz": "尝尝这个菜。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tahu",
+  "zh": "知道",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya tidak tahu.",
+  "exz": "我不知道。",
+  "img": null,
+  "note": "tahu 也指“豆腐”（闽南语借词）"
+ },
+ {
+  "w": "ingat",
+  "zh": "记得；记住",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya ingat nama dia.",
+  "exz": "我记得他的名字。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "lupa",
+  "zh": "忘记",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Maaf, saya lupa.",
+  "exz": "抱歉，我忘了。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pikir",
+  "zh": "想；思考",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya pikir itu bagus.",
+  "exz": "我觉得那很好。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "rasa",
+  "zh": "感觉；味道",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya rasa dingin.",
+  "exz": "我觉得冷。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "suka",
+  "zh": "喜欢",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya suka buah mangga.",
+  "exz": "我喜欢芒果。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "cinta",
+  "zh": "爱",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia cinta keluarganya.",
+  "exz": "他爱他的家人。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kirim",
+  "zh": "寄；发送",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya kirim pesan ke dia.",
+  "exz": "我给他发消息。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "terima",
+  "zh": "收到；接受",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya terima paket itu.",
+  "exz": "我收到了那个包裹。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tolak",
+  "zh": "拒绝",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia tolak permintaan saya.",
+  "exz": "他拒绝了我的请求。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "pilih",
+  "zh": "选择",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Pilih yang kamu suka.",
+  "exz": "选你喜欢的。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jawab",
+  "zh": "回答",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Jawab pertanyaan ini.",
+  "exz": "回答这个问题。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tanya",
+  "zh": "问；询问",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya tanya dia.",
+  "exz": "我问他。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "panggil",
+  "zh": "叫；称呼；召唤",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Ibu panggil saya.",
+  "exz": "妈妈叫我。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tertawa",
+  "zh": "笑",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Mereka tertawa bersama.",
+  "exz": "他们一起笑。",
+  "img": "laughing",
+  "note": ""
+ },
+ {
+  "w": "menangis",
+  "zh": "哭",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Bayi itu menangis.",
+  "exz": "婴儿在哭。",
+  "img": "crying baby",
+  "note": ""
+ },
+ {
+  "w": "senyum",
+  "zh": "微笑",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia senyum kepada saya.",
+  "exz": "他对我微笑。",
+  "img": "smile",
+  "note": ""
+ },
+ {
+  "w": "lari",
+  "zh": "跑",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia lari setiap pagi.",
+  "exz": "他每天早上跑步。",
+  "img": "running",
+  "note": ""
+ },
+ {
+  "w": "ada",
+  "zh": "有；存在",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Ada uang di dompet.",
+  "exz": "钱包里有钱。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "jadi",
+  "zh": "成为；变成",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia jadi guru.",
+  "exz": "他成了老师。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "kembali",
+  "zh": "返回；回来",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Dia kembali ke rumah.",
+  "exz": "他回到家。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "sampai",
+  "zh": "到达；直到",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Kami sampai di hotel.",
+  "exz": "我们到了酒店。",
+  "img": null,
+  "note": ""
+ },
+ {
+  "w": "tinggal",
+  "zh": "住；居住；剩下",
+  "pos": "v",
+  "unit": 9,
+  "ex": "Saya tinggal di Jakarta.",
+  "exz": "我住在雅加达。",
+  "img": null,
+  "note": ""
+ }
+]
